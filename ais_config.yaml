@@ -1,0 +1,630 @@
+project:
+  name: AIS-Based Municipal Event Venue Booking Forecasting and Revenue Optimization
+    System
+  version: 1.0.0
+  city: Surat
+  problem_type: Multi-output regression
+  forecasting_type: One-step observed-record forecast
+  optimization: AIS
+paths:
+  dataset: C:\Users\sagni\Downloads\Municipal Event Venue Booking Forecasting and
+    Revenue Optimization System\3490091a-b1a1-4e60-be6b-c8ac27b80ab2.csv
+  baseline_model: C:\Users\sagni\Downloads\Municipal Event Venue Booking Forecasting
+    and Revenue Optimization System\model.pkl
+  h5_model: C:\Users\sagni\Downloads\Municipal Event Venue Booking Forecasting and
+    Revenue Optimization System\ais_model.h5
+  pkl_model: C:\Users\sagni\Downloads\Municipal Event Venue Booking Forecasting and
+    Revenue Optimization System\ais_model.pkl
+  json_config: C:\Users\sagni\Downloads\Municipal Event Venue Booking Forecasting
+    and Revenue Optimization System\ais_model_config.json
+dataset:
+  city: Surat
+  records: 3446
+  start_date: '2017-06-23'
+  end_date: '2026-12-08'
+  total_bookings: 89859
+  total_revenue: 1563448665.0
+  partyplot_bookings: 33769
+  communityhall_bookings: 45273
+  auditorium_bookings: 10817
+  partyplot_revenue: 553027790.0
+  communityhall_revenue: 716587485.0
+  auditorium_revenue: 293833390.0
+features:
+- Year
+- Month
+- Day
+- Quarter
+- DayOfWeek
+- DayOfYear
+- WeekOfYear
+- IsWeekend
+- IsMonthStart
+- IsMonthEnd
+- TimeIndex
+- DaysSincePreviousRecord
+- Month_Sin
+- Month_Cos
+- DayOfWeek_Sin
+- DayOfWeek_Cos
+- DayOfYear_Sin
+- DayOfYear_Cos
+- No_of_booking_partyplot_Lag_1
+- No_of_booking_partyplot_Lag_3
+- No_of_booking_partyplot_Lag_7
+- No_of_booking_partyplot_Lag_14
+- No_of_booking_partyplot_Lag_30
+- No_of_booking_partyplot_RollingMean_7
+- No_of_booking_partyplot_RollingStd_7
+- No_of_booking_partyplot_RollingMax_7
+- No_of_booking_partyplot_RollingMean_14
+- No_of_booking_partyplot_RollingStd_14
+- No_of_booking_partyplot_RollingMax_14
+- No_of_booking_partyplot_RollingMean_30
+- No_of_booking_partyplot_RollingStd_30
+- No_of_booking_partyplot_RollingMax_30
+- TotAmt_of_booking_partyplot_Lag_1
+- TotAmt_of_booking_partyplot_Lag_3
+- TotAmt_of_booking_partyplot_Lag_7
+- TotAmt_of_booking_partyplot_Lag_14
+- TotAmt_of_booking_partyplot_Lag_30
+- TotAmt_of_booking_partyplot_RollingMean_7
+- TotAmt_of_booking_partyplot_RollingStd_7
+- TotAmt_of_booking_partyplot_RollingMax_7
+- TotAmt_of_booking_partyplot_RollingMean_14
+- TotAmt_of_booking_partyplot_RollingStd_14
+- TotAmt_of_booking_partyplot_RollingMax_14
+- TotAmt_of_booking_partyplot_RollingMean_30
+- TotAmt_of_booking_partyplot_RollingStd_30
+- TotAmt_of_booking_partyplot_RollingMax_30
+- No_of_booking_communityHall_Lag_1
+- No_of_booking_communityHall_Lag_3
+- No_of_booking_communityHall_Lag_7
+- No_of_booking_communityHall_Lag_14
+- No_of_booking_communityHall_Lag_30
+- No_of_booking_communityHall_RollingMean_7
+- No_of_booking_communityHall_RollingStd_7
+- No_of_booking_communityHall_RollingMax_7
+- No_of_booking_communityHall_RollingMean_14
+- No_of_booking_communityHall_RollingStd_14
+- No_of_booking_communityHall_RollingMax_14
+- No_of_booking_communityHall_RollingMean_30
+- No_of_booking_communityHall_RollingStd_30
+- No_of_booking_communityHall_RollingMax_30
+- TotAmt_of_booking_communityHall_Lag_1
+- TotAmt_of_booking_communityHall_Lag_3
+- TotAmt_of_booking_communityHall_Lag_7
+- TotAmt_of_booking_communityHall_Lag_14
+- TotAmt_of_booking_communityHall_Lag_30
+- TotAmt_of_booking_communityHall_RollingMean_7
+- TotAmt_of_booking_communityHall_RollingStd_7
+- TotAmt_of_booking_communityHall_RollingMax_7
+- TotAmt_of_booking_communityHall_RollingMean_14
+- TotAmt_of_booking_communityHall_RollingStd_14
+- TotAmt_of_booking_communityHall_RollingMax_14
+- TotAmt_of_booking_communityHall_RollingMean_30
+- TotAmt_of_booking_communityHall_RollingStd_30
+- TotAmt_of_booking_communityHall_RollingMax_30
+- No_of_booking_auditorium_Lag_1
+- No_of_booking_auditorium_Lag_3
+- No_of_booking_auditorium_Lag_7
+- No_of_booking_auditorium_Lag_14
+- No_of_booking_auditorium_Lag_30
+- No_of_booking_auditorium_RollingMean_7
+- No_of_booking_auditorium_RollingStd_7
+- No_of_booking_auditorium_RollingMax_7
+- No_of_booking_auditorium_RollingMean_14
+- No_of_booking_auditorium_RollingStd_14
+- No_of_booking_auditorium_RollingMax_14
+- No_of_booking_auditorium_RollingMean_30
+- No_of_booking_auditorium_RollingStd_30
+- No_of_booking_auditorium_RollingMax_30
+- TotAmt_of_booking_auditorium_Lag_1
+- TotAmt_of_booking_auditorium_Lag_3
+- TotAmt_of_booking_auditorium_Lag_7
+- TotAmt_of_booking_auditorium_Lag_14
+- TotAmt_of_booking_auditorium_Lag_30
+- TotAmt_of_booking_auditorium_RollingMean_7
+- TotAmt_of_booking_auditorium_RollingStd_7
+- TotAmt_of_booking_auditorium_RollingMax_7
+- TotAmt_of_booking_auditorium_RollingMean_14
+- TotAmt_of_booking_auditorium_RollingStd_14
+- TotAmt_of_booking_auditorium_RollingMax_14
+- TotAmt_of_booking_auditorium_RollingMean_30
+- TotAmt_of_booking_auditorium_RollingStd_30
+- TotAmt_of_booking_auditorium_RollingMax_30
+targets:
+- No_of_booking_partyplot
+- TotAmt_of_booking_partyplot
+- No_of_booking_communityHall
+- TotAmt_of_booking_communityHall
+- No_of_booking_auditorium
+- TotAmt_of_booking_auditorium
+ais:
+  algorithm: Clonal Selection Algorithm
+  affinity_function: Mean validation R2
+  population_size: 8
+  generations: 5
+  selection_size: 3
+  clones_per_antibody: 2
+  random_replacements: 2
+  mutation_rate: 0.35
+  mutation_strength: 0.15
+  minimum_mutation_strength: 0.02
+  search_epochs: 30
+  final_epochs: 150
+  random_seed: 42
+search_spaces:
+  AIS_Random_Forest:
+    n_estimators:
+    - 60
+    - 220
+    - int
+    max_depth:
+    - 4
+    - 24
+    - int
+    min_samples_split:
+    - 2
+    - 12
+    - int
+    min_samples_leaf:
+    - 1
+    - 8
+    - int
+    max_features:
+    - 0.3
+    - 1.0
+    - float
+  AIS_XGBoost:
+    n_estimators:
+    - 60
+    - 250
+    - int
+    max_depth:
+    - 2
+    - 8
+    - int
+    learning_rate:
+    - 0.01
+    - 0.2
+    - log
+    subsample:
+    - 0.6
+    - 1.0
+    - float
+    colsample_bytree:
+    - 0.5
+    - 1.0
+    - float
+    reg_lambda:
+    - 0.01
+    - 10.0
+    - log
+    min_child_weight:
+    - 1
+    - 8
+    - int
+  AIS_Deep_Neural_Network:
+    units_1:
+    - 64
+    - 256
+    - int
+    units_2:
+    - 32
+    - 128
+    - int
+    units_3:
+    - 16
+    - 64
+    - int
+    dropout:
+    - 0.05
+    - 0.4
+    - float
+    learning_rate:
+    - 0.0001
+    - 0.005
+    - log
+    batch_size_index:
+    - 0
+    - 2
+    - int
+optimized_models:
+  AIS_Random_Forest:
+    best_parameters:
+      n_estimators: 187
+      max_depth: 13
+      min_samples_split: 11
+      min_samples_leaf: 8
+      max_features: 0.8448684479516333
+    best_affinity: 0.11077979563181099
+    best_antibody:
+    - 0.7933126979497644
+    - 0.4473422885928122
+    - 0.8784172838486801
+    - 0.9973950386304619
+    - 0.7783834970737619
+    convergence:
+    - 0.10558962703644649
+    - 0.11062852537640915
+    - 0.11076949467686353
+    - 0.11077979563181099
+    - 0.11077979563181099
+  AIS_XGBoost:
+    best_parameters:
+      n_estimators: 87
+      max_depth: 4
+      learning_rate: 0.010049874316162262
+      subsample: 0.6629886688791556
+      colsample_bytree: 0.9264559183585672
+      reg_lambda: 0.027528724358690138
+      min_child_weight: 4
+    best_affinity: 0.06615994506458411
+    best_antibody:
+    - 0.14241477187365797
+    - 0.4054053484111563
+    - 0.0016607076748005323
+    - 0.1574716721978892
+    - 0.8529118367171343
+    - 0.14659536242693957
+    - 0.4598863159925959
+    convergence:
+    - -0.018891507906160083
+    - 0.02609284805491267
+    - 0.039643828508691435
+    - 0.06375462625401511
+    - 0.06615994506458411
+  AIS_Deep_Neural_Network:
+    best_parameters:
+      units_1: 203
+      units_2: 72
+      units_3: 21
+      dropout: 0.3997657080834673
+      learning_rate: 0.0006584181936413352
+      batch_size_index: 1
+    best_affinity: 0.019536137971534806
+    best_antibody:
+    - 0.724995700063911
+    - 0.42056201184161823
+    - 0.10110616593558497
+    - 0.9993305945241922
+    - 0.48176355136217164
+    - 0.3971377767225841
+    convergence:
+    - -0.028893002235373888
+    - -0.023520702953427897
+    - -0.023520702953427897
+    - -0.0031424627724141083
+    - 0.019536137971534806
+training:
+  train_samples: 2391
+  validation_samples: 512
+  test_samples: 513
+  split_type: Chronological
+  random_seed: 42
+  feature_scaler: StandardScaler
+  target_scaler: StandardScaler
+evaluation:
+  best_ml_model: AIS_Random_Forest
+  best_overall_model: AIS_Random_Forest
+  validation_results:
+    AIS_Random_Forest:
+      Mean_R2: 0.11077979563181099
+      Mean_WAPE: 67.60720085973195
+      Mean_SMAPE: 67.98279937088233
+      Target_Metrics:
+        No_of_booking_partyplot:
+          MAE: 5.225485088082362
+          MSE: 72.31972512863905
+          RMSE: 8.504100489095778
+          R2: 0.12475900753102809
+          R2_Percentage: 12.47590075310281
+          WAPE: 47.60584279534109
+          SMAPE: 49.96386664231756
+        TotAmt_of_booking_partyplot:
+          MAE: 94426.83367718104
+          MSE: 35351443284.945404
+          RMSE: 188019.79492847397
+          R2: 0.1382408283102713
+          R2_Percentage: 13.824082831027129
+          WAPE: 53.31209684895419
+          SMAPE: 57.5256633512937
+        No_of_booking_communityHall:
+          MAE: 5.985595716723575
+          MSE: 93.88725797516992
+          RMSE: 9.689543744427285
+          R2: 0.19342034227937832
+          R2_Percentage: 19.34203422793783
+          WAPE: 43.69297129972156
+          SMAPE: 44.03893436717656
+        TotAmt_of_booking_communityHall:
+          MAE: 103694.39961927806
+          MSE: 22726126911.914047
+          RMSE: 150751.87200135874
+          R2: 0.339668850220083
+          R2_Percentage: 33.9668850220083
+          WAPE: 40.98402402947736
+          SMAPE: 45.21118195567867
+        No_of_booking_auditorium:
+          MAE: 3.427922645729888
+          MSE: 43.549739429276606
+          RMSE: 6.599222638256464
+          R2: -0.19570597232251719
+          R2_Percentage: -19.570597232251718
+          WAPE: 137.65461918538844
+          SMAPE: 110.43011347676095
+        TotAmt_of_booking_auditorium:
+          MAE: 80980.84931877186
+          MSE: 14742186409.843271
+          RMSE: 121417.40571204473
+          R2: 0.06429571777262244
+          R2_Percentage: 6.429571777262244
+          WAPE: 82.39365099950905
+          SMAPE: 100.7270364320666
+    AIS_XGBoost:
+      Mean_R2: 0.06615994506458411
+      Mean_WAPE: 65.6644922885282
+      Mean_SMAPE: 68.13772983269125
+      Target_Metrics:
+        No_of_booking_partyplot:
+          MAE: 5.324786322191358
+          MSE: 78.03113524873923
+          RMSE: 8.833523376815123
+          R2: 0.05563733632691237
+          R2_Percentage: 5.563733632691237
+          WAPE: 48.51050884273977
+          SMAPE: 50.732977714597794
+        TotAmt_of_booking_partyplot:
+          MAE: 94661.7760925293
+          MSE: 36132483934.73795
+          RMSE: 190085.46481711313
+          R2: 0.11920146581533564
+          R2_Percentage: 11.920146581533563
+          WAPE: 53.44474211845241
+          SMAPE: 58.5497770451
+        No_of_booking_communityHall:
+          MAE: 6.381959516555071
+          MSE: 101.70391113636036
+          RMSE: 10.084835702001316
+          R2: 0.12626795581878747
+          R2_Percentage: 12.626795581878747
+          WAPE: 46.586302715657204
+          SMAPE: 48.55799932203365
+        TotAmt_of_booking_communityHall:
+          MAE: 107392.44358825684
+          MSE: 25642461521.235577
+          RMSE: 160132.63727683865
+          R2: 0.2549317283523578
+          R2_Percentage: 25.49317283523578
+          WAPE: 42.445633561362946
+          SMAPE: 46.84480721065497
+        No_of_booking_auditorium:
+          MAE: 3.020600118674338
+          MSE: 44.39483225201299
+          RMSE: 6.6629447132640225
+          R2: -0.21890892482132096
+          R2_Percentage: -21.890892482132095
+          WAPE: 121.29782437343223
+          SMAPE: 104.43376104186086
+        TotAmt_of_booking_auditorium:
+          MAE: 80301.00115203857
+          MSE: 14812542867.274754
+          RMSE: 121706.7905553127
+          R2: 0.05983010889543239
+          R2_Percentage: 5.983010889543239
+          WAPE: 81.70194211952459
+          SMAPE: 99.7070566619002
+    AIS_Deep_Neural_Network:
+      Mean_R2: 0.019536137971534806
+      Mean_WAPE: 65.7331649512067
+      Mean_SMAPE: 73.26586599986489
+      Target_Metrics:
+        No_of_booking_partyplot:
+          MAE: 6.115807957248762
+          MSE: 83.9332539994054
+          RMSE: 9.161509373427798
+          R2: -0.015792363714316027
+          R2_Percentage: -1.5792363714316027
+          WAPE: 55.716969290237834
+          SMAPE: 57.37490925601654
+        TotAmt_of_booking_partyplot:
+          MAE: 99306.50614929199
+          MSE: 37417773287.53268
+          RMSE: 193436.74234108854
+          R2: 0.08787007492647514
+          R2_Percentage: 8.787007492647515
+          WAPE: 56.067093085656566
+          SMAPE: 59.92044003445361
+        No_of_booking_communityHall:
+          MAE: 6.9978353483602405
+          MSE: 107.20464600666675
+          RMSE: 10.353967645625842
+          R2: 0.07901148092975618
+          R2_Percentage: 7.901148092975618
+          WAPE: 51.082003113208486
+          SMAPE: 50.39126168491415
+        TotAmt_of_booking_communityHall:
+          MAE: 115247.86232757568
+          MSE: 31152907670.394398
+          RMSE: 176501.86307910294
+          R2: 0.09482000955495973
+          R2_Percentage: 9.482000955495973
+          WAPE: 45.55039786450663
+          SMAPE: 50.201675965255
+        No_of_booking_auditorium:
+          MAE: 2.568191681850294
+          MSE: 39.26183232626097
+          RMSE: 6.265926294352733
+          R2: -0.07797676890980476
+          R2_Percentage: -7.797676890980476
+          WAPE: 103.13052087116475
+          SMAPE: 112.86581963557971
+        TotAmt_of_booking_auditorium:
+          MAE: 81431.34440994263
+          MSE: 16554210134.795536
+          RMSE: 128663.16541573014
+          R2: -0.050715604957861427
+          R2_Percentage: -5.071560495786143
+          WAPE: 82.85200548246594
+          SMAPE: 108.84108942297036
+  test_results:
+    AIS_Random_Forest:
+      Mean_R2: 0.060053678727783256
+      Mean_WAPE: 69.25538747258243
+      Mean_SMAPE: 70.87150225233005
+      Target_Metrics:
+        No_of_booking_partyplot:
+          MAE: 5.385197655527708
+          MSE: 56.21468091544905
+          RMSE: 7.497645024636006
+          R2: 0.15332351082426643
+          R2_Percentage: 15.332351082426642
+          WAPE: 57.43464443421444
+          SMAPE: 59.10260079039915
+        TotAmt_of_booking_partyplot:
+          MAE: 107899.74001864897
+          MSE: 24157099110.74339
+          RMSE: 155425.5420152794
+          R2: 0.20859165921141876
+          R2_Percentage: 20.859165921141877
+          WAPE: 59.12829243547269
+          SMAPE: 65.4276746013683
+        No_of_booking_communityHall:
+          MAE: 6.40914634524791
+          MSE: 102.8843094370865
+          RMSE: 10.143190298771216
+          R2: 0.14831980926033317
+          R2_Percentage: 14.831980926033317
+          WAPE: 47.205916369162644
+          SMAPE: 46.23591567938155
+        TotAmt_of_booking_communityHall:
+          MAE: 111496.51437443512
+          MSE: 21967216280.33911
+          RMSE: 148213.41464367896
+          R2: 0.2924740781796734
+          R2_Percentage: 29.247407817967343
+          WAPE: 42.83691627477013
+          SMAPE: 48.245545772285794
+        No_of_booking_auditorium:
+          MAE: 3.378266900964426
+          MSE: 23.016269218745702
+          RMSE: 4.797527406773796
+          R2: -0.489691375137993
+          R2_Percentage: -48.969137513799296
+          WAPE: 130.4026275541573
+          SMAPE: 105.74802340004754
+        TotAmt_of_booking_auditorium:
+          MAE: 101186.44609956644
+          MSE: 27924389911.551277
+          RMSE: 167105.92422637588
+          R2: 0.047304390029000776
+          R2_Percentage: 4.730439002900077
+          WAPE: 78.5239277677174
+          SMAPE: 100.46925327049799
+    AIS_XGBoost:
+      Mean_R2: -0.12134084809199815
+      Mean_WAPE: 69.11119028330887
+      Mean_SMAPE: 70.81057044035674
+      Target_Metrics:
+        No_of_booking_partyplot:
+          MAE: 5.274260248589469
+          MSE: 59.635962117899865
+          RMSE: 7.722432396460319
+          R2: 0.1017939404380026
+          R2_Percentage: 10.179394043800261
+          WAPE: 56.25146585293966
+          SMAPE: 58.87544282144067
+        TotAmt_of_booking_partyplot:
+          MAE: 105349.8480293616
+          MSE: 25144602128.87044
+          RMSE: 158570.49577039998
+          R2: 0.17624017025502814
+          R2_Percentage: 17.624017025502813
+          WAPE: 57.73096970610008
+          SMAPE: 64.96669765998212
+        No_of_booking_communityHall:
+          MAE: 6.5499343351546315
+          MSE: 109.39682430292821
+          RMSE: 10.459293680881526
+          R2: 0.09440896577523683
+          R2_Percentage: 9.440896577523683
+          WAPE: 48.24287600767159
+          SMAPE: 49.32229065991578
+        TotAmt_of_booking_communityHall:
+          MAE: 114744.73732943469
+          MSE: 24115608832.815723
+          RMSE: 155292.01149066145
+          R2: 0.22327808166720708
+          R2_Percentage: 22.327808166720708
+          WAPE: 44.08488223626935
+          SMAPE: 49.888460742297276
+        No_of_booking_auditorium:
+          MAE: 3.3542231830239992
+          MSE: 35.924815105568065
+          RMSE: 5.993731317432244
+          R2: -1.3251764526895946
+          R2_Percentage: -132.51764526895946
+          WAPE: 129.47452918670515
+          SMAPE: 100.87436596691886
+        TotAmt_of_booking_auditorium:
+          MAE: 101648.39986903021
+          MSE: 29269590913.87122
+          RMSE: 171083.5787382039
+          R2: 0.0014102060021310425
+          R2_Percentage: 0.14102060021310425
+          WAPE: 78.88241871016737
+          SMAPE: 100.9361647915857
+    AIS_Deep_Neural_Network:
+      Mean_R2: -0.015553677990161219
+      Mean_WAPE: 68.12127986490674
+      Mean_SMAPE: 76.82446285447688
+      Target_Metrics:
+        No_of_booking_partyplot:
+          MAE: 6.427562245151453
+          MSE: 74.56031239144824
+          RMSE: 8.634831347018205
+          R2: -0.12298891498445252
+          R2_Percentage: -12.298891498445252
+          WAPE: 68.55175533810177
+          SMAPE: 64.68902280195296
+        TotAmt_of_booking_partyplot:
+          MAE: 112701.59105445906
+          MSE: 25893853987.458576
+          RMSE: 160915.67352951848
+          R2: 0.1516940040320197
+          R2_Percentage: 15.169400403201971
+          WAPE: 61.75967275416376
+          SMAPE: 67.54376194569113
+        No_of_booking_communityHall:
+          MAE: 7.029256322462889
+          MSE: 109.3562349371492
+          RMSE: 10.45735315159382
+          R2: 0.09474496607477534
+          R2_Percentage: 9.474496607477533
+          WAPE: 51.77327341598653
+          SMAPE: 51.1835621364931
+        TotAmt_of_booking_communityHall:
+          MAE: 122729.44617294104
+          MSE: 28339369023.015038
+          RMSE: 168343.01002125107
+          R2: 0.08723809444345332
+          R2_Percentage: 8.723809444345331
+          WAPE: 47.15260418369306
+          SMAPE: 53.52770060319572
+        No_of_booking_auditorium:
+          MAE: 2.534531379238381
+          MSE: 19.037832430862633
+          RMSE: 4.36323646286362
+          R2: -0.23219338912147003
+          R2_Percentage: -23.219338912147002
+          WAPE: 97.83405549656054
+          SMAPE: 112.93074460413885
+        TotAmt_of_booking_auditorium:
+          MAE: 105222.8646092703
+          MSE: 31415943052.896244
+          RMSE: 177245.43168413747
+          R2: -0.07181682838529313
+          R2_Percentage: -7.181682838529313
+          WAPE: 81.65631800093482
+          SMAPE: 111.07198503538957

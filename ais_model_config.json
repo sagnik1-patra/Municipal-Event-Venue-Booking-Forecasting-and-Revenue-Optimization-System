@@ -1,0 +1,1532 @@
+{
+    "project_name": "AIS-Based Municipal Event Venue Booking Forecasting and Revenue Optimization System",
+    "version": "1.0.0",
+    "created_at": "2026-12-09T12:07:31.761877",
+    "optimization_algorithm": "Artificial Immune System - CLONALG",
+    "dataset_summary": {
+        "city": "Surat",
+        "records": 3446,
+        "start_date": "2017-06-23",
+        "end_date": "2026-12-08",
+        "total_bookings": 89859,
+        "total_revenue": 1563448665.0,
+        "partyplot_bookings": 33769,
+        "communityhall_bookings": 45273,
+        "auditorium_bookings": 10817,
+        "partyplot_revenue": 553027790.0,
+        "communityhall_revenue": 716587485.0,
+        "auditorium_revenue": 293833390.0
+    },
+    "input_features": [
+        "Year",
+        "Month",
+        "Day",
+        "Quarter",
+        "DayOfWeek",
+        "DayOfYear",
+        "WeekOfYear",
+        "IsWeekend",
+        "IsMonthStart",
+        "IsMonthEnd",
+        "TimeIndex",
+        "DaysSincePreviousRecord",
+        "Month_Sin",
+        "Month_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "DayOfYear_Sin",
+        "DayOfYear_Cos",
+        "No_of_booking_partyplot_Lag_1",
+        "No_of_booking_partyplot_Lag_3",
+        "No_of_booking_partyplot_Lag_7",
+        "No_of_booking_partyplot_Lag_14",
+        "No_of_booking_partyplot_Lag_30",
+        "No_of_booking_partyplot_RollingMean_7",
+        "No_of_booking_partyplot_RollingStd_7",
+        "No_of_booking_partyplot_RollingMax_7",
+        "No_of_booking_partyplot_RollingMean_14",
+        "No_of_booking_partyplot_RollingStd_14",
+        "No_of_booking_partyplot_RollingMax_14",
+        "No_of_booking_partyplot_RollingMean_30",
+        "No_of_booking_partyplot_RollingStd_30",
+        "No_of_booking_partyplot_RollingMax_30",
+        "TotAmt_of_booking_partyplot_Lag_1",
+        "TotAmt_of_booking_partyplot_Lag_3",
+        "TotAmt_of_booking_partyplot_Lag_7",
+        "TotAmt_of_booking_partyplot_Lag_14",
+        "TotAmt_of_booking_partyplot_Lag_30",
+        "TotAmt_of_booking_partyplot_RollingMean_7",
+        "TotAmt_of_booking_partyplot_RollingStd_7",
+        "TotAmt_of_booking_partyplot_RollingMax_7",
+        "TotAmt_of_booking_partyplot_RollingMean_14",
+        "TotAmt_of_booking_partyplot_RollingStd_14",
+        "TotAmt_of_booking_partyplot_RollingMax_14",
+        "TotAmt_of_booking_partyplot_RollingMean_30",
+        "TotAmt_of_booking_partyplot_RollingStd_30",
+        "TotAmt_of_booking_partyplot_RollingMax_30",
+        "No_of_booking_communityHall_Lag_1",
+        "No_of_booking_communityHall_Lag_3",
+        "No_of_booking_communityHall_Lag_7",
+        "No_of_booking_communityHall_Lag_14",
+        "No_of_booking_communityHall_Lag_30",
+        "No_of_booking_communityHall_RollingMean_7",
+        "No_of_booking_communityHall_RollingStd_7",
+        "No_of_booking_communityHall_RollingMax_7",
+        "No_of_booking_communityHall_RollingMean_14",
+        "No_of_booking_communityHall_RollingStd_14",
+        "No_of_booking_communityHall_RollingMax_14",
+        "No_of_booking_communityHall_RollingMean_30",
+        "No_of_booking_communityHall_RollingStd_30",
+        "No_of_booking_communityHall_RollingMax_30",
+        "TotAmt_of_booking_communityHall_Lag_1",
+        "TotAmt_of_booking_communityHall_Lag_3",
+        "TotAmt_of_booking_communityHall_Lag_7",
+        "TotAmt_of_booking_communityHall_Lag_14",
+        "TotAmt_of_booking_communityHall_Lag_30",
+        "TotAmt_of_booking_communityHall_RollingMean_7",
+        "TotAmt_of_booking_communityHall_RollingStd_7",
+        "TotAmt_of_booking_communityHall_RollingMax_7",
+        "TotAmt_of_booking_communityHall_RollingMean_14",
+        "TotAmt_of_booking_communityHall_RollingStd_14",
+        "TotAmt_of_booking_communityHall_RollingMax_14",
+        "TotAmt_of_booking_communityHall_RollingMean_30",
+        "TotAmt_of_booking_communityHall_RollingStd_30",
+        "TotAmt_of_booking_communityHall_RollingMax_30",
+        "No_of_booking_auditorium_Lag_1",
+        "No_of_booking_auditorium_Lag_3",
+        "No_of_booking_auditorium_Lag_7",
+        "No_of_booking_auditorium_Lag_14",
+        "No_of_booking_auditorium_Lag_30",
+        "No_of_booking_auditorium_RollingMean_7",
+        "No_of_booking_auditorium_RollingStd_7",
+        "No_of_booking_auditorium_RollingMax_7",
+        "No_of_booking_auditorium_RollingMean_14",
+        "No_of_booking_auditorium_RollingStd_14",
+        "No_of_booking_auditorium_RollingMax_14",
+        "No_of_booking_auditorium_RollingMean_30",
+        "No_of_booking_auditorium_RollingStd_30",
+        "No_of_booking_auditorium_RollingMax_30",
+        "TotAmt_of_booking_auditorium_Lag_1",
+        "TotAmt_of_booking_auditorium_Lag_3",
+        "TotAmt_of_booking_auditorium_Lag_7",
+        "TotAmt_of_booking_auditorium_Lag_14",
+        "TotAmt_of_booking_auditorium_Lag_30",
+        "TotAmt_of_booking_auditorium_RollingMean_7",
+        "TotAmt_of_booking_auditorium_RollingStd_7",
+        "TotAmt_of_booking_auditorium_RollingMax_7",
+        "TotAmt_of_booking_auditorium_RollingMean_14",
+        "TotAmt_of_booking_auditorium_RollingStd_14",
+        "TotAmt_of_booking_auditorium_RollingMax_14",
+        "TotAmt_of_booking_auditorium_RollingMean_30",
+        "TotAmt_of_booking_auditorium_RollingStd_30",
+        "TotAmt_of_booking_auditorium_RollingMax_30"
+    ],
+    "output_targets": [
+        "No_of_booking_partyplot",
+        "TotAmt_of_booking_partyplot",
+        "No_of_booking_communityHall",
+        "TotAmt_of_booking_communityHall",
+        "No_of_booking_auditorium",
+        "TotAmt_of_booking_auditorium"
+    ],
+    "input_dimension": 102,
+    "output_dimension": 6,
+    "ais_configuration": {
+        "population_size": 8,
+        "generations": 5,
+        "selection_size": 3,
+        "clones_per_antibody": 2,
+        "random_replacements": 2,
+        "mutation_rate": 0.35,
+        "mutation_strength": 0.15,
+        "minimum_mutation_strength": 0.02,
+        "search_epochs": 30,
+        "final_epochs": 150,
+        "random_seed": 42
+    },
+    "optimization_results": {
+        "AIS_Random_Forest": {
+            "best_parameters": {
+                "n_estimators": 187,
+                "max_depth": 13,
+                "min_samples_split": 11,
+                "min_samples_leaf": 8,
+                "max_features": 0.8448684479516333
+            },
+            "best_affinity": 0.11077979563181099,
+            "best_antibody": [
+                0.7933126979497644,
+                0.4473422885928122,
+                0.8784172838486801,
+                0.9973950386304619,
+                0.7783834970737619
+            ],
+            "convergence": [
+                0.10558962703644649,
+                0.11062852537640915,
+                0.11076949467686353,
+                0.11077979563181099,
+                0.11077979563181099
+            ]
+        },
+        "AIS_XGBoost": {
+            "best_parameters": {
+                "n_estimators": 87,
+                "max_depth": 4,
+                "learning_rate": 0.010049874316162262,
+                "subsample": 0.6629886688791556,
+                "colsample_bytree": 0.9264559183585672,
+                "reg_lambda": 0.027528724358690138,
+                "min_child_weight": 4
+            },
+            "best_affinity": 0.06615994506458411,
+            "best_antibody": [
+                0.14241477187365797,
+                0.4054053484111563,
+                0.0016607076748005323,
+                0.1574716721978892,
+                0.8529118367171343,
+                0.14659536242693957,
+                0.4598863159925959
+            ],
+            "convergence": [
+                -0.018891507906160083,
+                0.02609284805491267,
+                0.039643828508691435,
+                0.06375462625401511,
+                0.06615994506458411
+            ]
+        },
+        "AIS_Deep_Neural_Network": {
+            "best_parameters": {
+                "units_1": 203,
+                "units_2": 72,
+                "units_3": 21,
+                "dropout": 0.3997657080834673,
+                "learning_rate": 0.0006584181936413352,
+                "batch_size_index": 1
+            },
+            "best_affinity": 0.019536137971534806,
+            "best_antibody": [
+                0.724995700063911,
+                0.42056201184161823,
+                0.10110616593558497,
+                0.9993305945241922,
+                0.48176355136217164,
+                0.3971377767225841
+            ],
+            "convergence": [
+                -0.028893002235373888,
+                -0.023520702953427897,
+                -0.023520702953427897,
+                -0.0031424627724141083,
+                0.019536137971534806
+            ]
+        }
+    },
+    "optimization_history": [
+        {
+            "Model": "AIS_Random_Forest",
+            "Generation": 1,
+            "Generation_Best_Affinity": 0.10558962703644649,
+            "Best_Affinity": 0.10558962703644649,
+            "Mean_Population_Affinity": 0.03518708935940981,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 32.89677834510803,
+            "Best_Parameters": "{\"n_estimators\": 181, \"max_depth\": 11, \"min_samples_split\": 12, \"min_samples_leaf\": 8, \"max_features\": 0.8448684479516333}"
+        },
+        {
+            "Model": "AIS_Random_Forest",
+            "Generation": 2,
+            "Generation_Best_Affinity": 0.11062852537640915,
+            "Best_Affinity": 0.11062852537640915,
+            "Mean_Population_Affinity": 0.07175384857674418,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 26.36095428466797,
+            "Best_Parameters": "{\"n_estimators\": 181, \"max_depth\": 13, \"min_samples_split\": 12, \"min_samples_leaf\": 8, \"max_features\": 0.8448684479516333}"
+        },
+        {
+            "Model": "AIS_Random_Forest",
+            "Generation": 3,
+            "Generation_Best_Affinity": 0.11076949467686353,
+            "Best_Affinity": 0.11076949467686353,
+            "Mean_Population_Affinity": 0.09347705931082348,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 17.458775997161865,
+            "Best_Parameters": "{\"n_estimators\": 178, \"max_depth\": 13, \"min_samples_split\": 12, \"min_samples_leaf\": 8, \"max_features\": 0.8358544871132607}"
+        },
+        {
+            "Model": "AIS_Random_Forest",
+            "Generation": 4,
+            "Generation_Best_Affinity": 0.11077979563181099,
+            "Best_Affinity": 0.11077979563181099,
+            "Mean_Population_Affinity": 0.0896072276145125,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 26.312071084976196,
+            "Best_Parameters": "{\"n_estimators\": 187, \"max_depth\": 13, \"min_samples_split\": 11, \"min_samples_leaf\": 8, \"max_features\": 0.8448684479516333}"
+        },
+        {
+            "Model": "AIS_Random_Forest",
+            "Generation": 5,
+            "Generation_Best_Affinity": 0.11077979563181099,
+            "Best_Affinity": 0.11077979563181099,
+            "Mean_Population_Affinity": 0.06090395389234367,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 22.91045093536377,
+            "Best_Parameters": "{\"n_estimators\": 187, \"max_depth\": 13, \"min_samples_split\": 11, \"min_samples_leaf\": 8, \"max_features\": 0.8448684479516333}"
+        },
+        {
+            "Model": "AIS_XGBoost",
+            "Generation": 1,
+            "Generation_Best_Affinity": -0.018891507906160083,
+            "Best_Affinity": -0.018891507906160083,
+            "Mean_Population_Affinity": -0.29471275077843934,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 51.776262283325195,
+            "Best_Parameters": "{\"n_estimators\": 229, \"max_depth\": 2, \"learning_rate\": 0.016861603287942218, \"subsample\": 0.7168237321258113, \"colsample_bytree\": 0.758867089802053, \"reg_lambda\": 0.5745601736566626, \"min_child_weight\": 4}"
+        },
+        {
+            "Model": "AIS_XGBoost",
+            "Generation": 2,
+            "Generation_Best_Affinity": 0.02609284805491267,
+            "Best_Affinity": 0.02609284805491267,
+            "Mean_Population_Affinity": -0.07235071742791908,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 19.0389347076416,
+            "Best_Parameters": "{\"n_estimators\": 116, \"max_depth\": 5, \"learning_rate\": 0.011634311145961909, \"subsample\": 0.644828148399479, \"colsample_bytree\": 0.9449350931381022, \"reg_lambda\": 0.010085540728465245, \"min_child_weight\": 5}"
+        },
+        {
+            "Model": "AIS_XGBoost",
+            "Generation": 3,
+            "Generation_Best_Affinity": 0.039643828508691435,
+            "Best_Affinity": 0.039643828508691435,
+            "Mean_Population_Affinity": -0.020050778928354333,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 20.041500329971313,
+            "Best_Parameters": "{\"n_estimators\": 96, \"max_depth\": 4, \"learning_rate\": 0.010049874316162262, \"subsample\": 0.6563516635956257, \"colsample_bytree\": 0.9264559183585672, \"reg_lambda\": 0.022016327509934354, \"min_child_weight\": 5}"
+        },
+        {
+            "Model": "AIS_XGBoost",
+            "Generation": 4,
+            "Generation_Best_Affinity": 0.06375462625401511,
+            "Best_Affinity": 0.06375462625401511,
+            "Mean_Population_Affinity": -0.026331631155831595,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 24.493141174316406,
+            "Best_Parameters": "{\"n_estimators\": 92, \"max_depth\": 4, \"learning_rate\": 0.010049874316162262, \"subsample\": 0.6629886688791556, \"colsample_bytree\": 0.9264559183585672, \"reg_lambda\": 0.027528724358690138, \"min_child_weight\": 4}"
+        },
+        {
+            "Model": "AIS_XGBoost",
+            "Generation": 5,
+            "Generation_Best_Affinity": 0.06615994506458411,
+            "Best_Affinity": 0.06615994506458411,
+            "Mean_Population_Affinity": -0.01650194245663925,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 32.22037482261658,
+            "Best_Parameters": "{\"n_estimators\": 87, \"max_depth\": 4, \"learning_rate\": 0.010049874316162262, \"subsample\": 0.6629886688791556, \"colsample_bytree\": 0.9264559183585672, \"reg_lambda\": 0.027528724358690138, \"min_child_weight\": 4}"
+        },
+        {
+            "Model": "AIS_Deep_Neural_Network",
+            "Generation": 1,
+            "Generation_Best_Affinity": -0.028893002235373888,
+            "Best_Affinity": -0.028893002235373888,
+            "Mean_Population_Affinity": -0.17582198094601342,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 193.50655460357666,
+            "Best_Parameters": "{\"units_1\": 233, \"units_2\": 68, \"units_3\": 21, \"dropout\": 0.3338370157839727, \"learning_rate\": 0.0006584181936413352, \"batch_size_index\": 1}"
+        },
+        {
+            "Model": "AIS_Deep_Neural_Network",
+            "Generation": 2,
+            "Generation_Best_Affinity": -0.023520702953427897,
+            "Best_Affinity": -0.023520702953427897,
+            "Mean_Population_Affinity": -0.10522059358054617,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 149.86789298057556,
+            "Best_Parameters": "{\"units_1\": 233, \"units_2\": 67, \"units_3\": 21, \"dropout\": 0.3723509928193651, \"learning_rate\": 0.0004881250083152197, \"batch_size_index\": 1}"
+        },
+        {
+            "Model": "AIS_Deep_Neural_Network",
+            "Generation": 3,
+            "Generation_Best_Affinity": -0.023520702953427897,
+            "Best_Affinity": -0.023520702953427897,
+            "Mean_Population_Affinity": -0.1317747410458262,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 169.02858877182007,
+            "Best_Parameters": "{\"units_1\": 233, \"units_2\": 67, \"units_3\": 21, \"dropout\": 0.3723509928193651, \"learning_rate\": 0.0004881250083152197, \"batch_size_index\": 1}"
+        },
+        {
+            "Model": "AIS_Deep_Neural_Network",
+            "Generation": 4,
+            "Generation_Best_Affinity": -0.0031424627724141083,
+            "Best_Affinity": -0.0031424627724141083,
+            "Mean_Population_Affinity": -0.06161674973156139,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 144.75995564460754,
+            "Best_Parameters": "{\"units_1\": 224, \"units_2\": 72, \"units_3\": 21, \"dropout\": 0.3997657080834673, \"learning_rate\": 0.0006584181936413352, \"batch_size_index\": 1}"
+        },
+        {
+            "Model": "AIS_Deep_Neural_Network",
+            "Generation": 5,
+            "Generation_Best_Affinity": 0.019536137971534806,
+            "Best_Affinity": 0.019536137971534806,
+            "Mean_Population_Affinity": -0.035126982575292065,
+            "Evaluated_Clones": 9,
+            "Execution_Time_Seconds": 154.8995110988617,
+            "Best_Parameters": "{\"units_1\": 203, \"units_2\": 72, \"units_3\": 21, \"dropout\": 0.3997657080834673, \"learning_rate\": 0.0006584181936413352, \"batch_size_index\": 1}"
+        }
+    ],
+    "deep_learning_architecture": {
+        "module": "keras",
+        "class_name": "Sequential",
+        "config": {
+            "name": "sequential",
+            "trainable": true,
+            "dtype": {
+                "module": "keras",
+                "class_name": "DTypePolicy",
+                "config": {
+                    "name": "float32"
+                },
+                "registered_name": null
+            },
+            "layers": [
+                {
+                    "module": "keras.layers",
+                    "class_name": "InputLayer",
+                    "config": {
+                        "batch_shape": [
+                            null,
+                            102
+                        ],
+                        "dtype": "float32",
+                        "sparse": false,
+                        "ragged": false,
+                        "name": "input_layer"
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 203,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            102
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "BatchNormalization",
+                    "config": {
+                        "name": "batch_normalization",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "axis": -1,
+                        "momentum": 0.99,
+                        "epsilon": 0.001,
+                        "center": true,
+                        "scale": true,
+                        "beta_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "gamma_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_mean_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_variance_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "beta_regularizer": null,
+                        "gamma_regularizer": null,
+                        "beta_constraint": null,
+                        "gamma_constraint": null,
+                        "synchronized": false
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            203
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dropout",
+                    "config": {
+                        "name": "dropout",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "rate": 0.3997657080834673,
+                        "seed": null,
+                        "noise_shape": null
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_1",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 72,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            203
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "BatchNormalization",
+                    "config": {
+                        "name": "batch_normalization_1",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "axis": -1,
+                        "momentum": 0.99,
+                        "epsilon": 0.001,
+                        "center": true,
+                        "scale": true,
+                        "beta_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "gamma_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_mean_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_variance_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "beta_regularizer": null,
+                        "gamma_regularizer": null,
+                        "beta_constraint": null,
+                        "gamma_constraint": null,
+                        "synchronized": false
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            72
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dropout",
+                    "config": {
+                        "name": "dropout_1",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "rate": 0.3997657080834673,
+                        "seed": null,
+                        "noise_shape": null
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_2",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 21,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            72
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_3",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 6,
+                        "activation": "linear",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            21
+                        ]
+                    }
+                }
+            ],
+            "build_input_shape": [
+                null,
+                102
+            ]
+        },
+        "registered_name": null,
+        "build_config": {
+            "input_shape": [
+                null,
+                102
+            ]
+        },
+        "compile_config": {
+            "loss": "mse",
+            "loss_weights": null,
+            "metrics": [
+                "mae"
+            ],
+            "weighted_metrics": null,
+            "run_eagerly": false,
+            "steps_per_execution": 1,
+            "jit_compile": false
+        }
+    },
+    "deep_learning_parameters": {
+        "units_1": 203,
+        "units_2": 72,
+        "units_3": 21,
+        "dropout": 0.3997657080834673,
+        "learning_rate": 0.0006584181936413352,
+        "batch_size_index": 1
+    },
+    "training_history": {
+        "loss": [
+            2.5933122634887695,
+            1.5851671695709229,
+            1.3306845426559448,
+            1.218457579612732,
+            1.1508005857467651,
+            1.0965042114257812,
+            1.0562453269958496,
+            1.018173098564148,
+            1.020625114440918,
+            0.9853111505508423,
+            0.9751940369606018,
+            0.9701210856437683,
+            0.9617435336112976,
+            0.9341350197792053,
+            0.9283807277679443,
+            0.9110194444656372,
+            0.9172186851501465,
+            0.9029766917228699,
+            0.8910773396492004,
+            0.8857898712158203,
+            0.8715903759002686,
+            0.8562084436416626,
+            0.856507420539856,
+            0.8498818278312683,
+            0.8406996726989746,
+            0.8232665657997131,
+            0.8252636790275574,
+            0.8186182975769043,
+            0.7951062321662903,
+            0.7916607856750488,
+            0.7798548936843872,
+            0.7833130359649658,
+            0.786824107170105,
+            0.7656841278076172,
+            0.749491274356842,
+            0.7541847229003906,
+            0.7415531277656555
+        ],
+        "mae": [
+            1.1548669338226318,
+            0.8492950201034546,
+            0.7410696148872375,
+            0.6813858151435852,
+            0.6517707705497742,
+            0.6214554905891418,
+            0.6010757088661194,
+            0.5837960839271545,
+            0.5773438215255737,
+            0.5620574951171875,
+            0.5491630434989929,
+            0.5485475659370422,
+            0.5386825799942017,
+            0.5324440002441406,
+            0.5269842147827148,
+            0.5223882794380188,
+            0.5183820724487305,
+            0.5161498785018921,
+            0.5126389265060425,
+            0.507185697555542,
+            0.5037539601325989,
+            0.4963805079460144,
+            0.49676164984703064,
+            0.4938785135746002,
+            0.48899462819099426,
+            0.48764950037002563,
+            0.4847011864185333,
+            0.4862678349018097,
+            0.4792819321155548,
+            0.47725462913513184,
+            0.4733688235282898,
+            0.47670239210128784,
+            0.48127850890159607,
+            0.47376155853271484,
+            0.4718855917453766,
+            0.4736669659614563,
+            0.4706265330314636
+        ],
+        "val_loss": [
+            0.8406213521957397,
+            0.8402039408683777,
+            0.8370646238327026,
+            0.8322619795799255,
+            0.8399015665054321,
+            0.8362420797348022,
+            0.831233024597168,
+            0.8337095975875854,
+            0.8213633298873901,
+            0.806943953037262,
+            0.7961528897285461,
+            0.7968664765357971,
+            0.7957754135131836,
+            0.7810006737709045,
+            0.7800450921058655,
+            0.789269208908081,
+            0.7777354121208191,
+            0.7747754454612732,
+            0.7706215977668762,
+            0.764981746673584,
+            0.7729760408401489,
+            0.7623815536499023,
+            0.7685235738754272,
+            0.7767015695571899,
+            0.7780328392982483,
+            0.7711917161941528,
+            0.7735109925270081,
+            0.7744958400726318,
+            0.7694380283355713,
+            0.763488233089447,
+            0.7648785710334778,
+            0.774035632610321,
+            0.773928165435791,
+            0.7757863998413086,
+            0.7721793055534363,
+            0.7764837741851807,
+            0.7783517837524414
+        ],
+        "val_mae": [
+            0.526203453540802,
+            0.5284407734870911,
+            0.5284775495529175,
+            0.5262028574943542,
+            0.5259804129600525,
+            0.5204113125801086,
+            0.5139559507369995,
+            0.5120468139648438,
+            0.5059405565261841,
+            0.49922582507133484,
+            0.4975664019584656,
+            0.4921613037586212,
+            0.490882933139801,
+            0.48594534397125244,
+            0.48481646180152893,
+            0.4854106903076172,
+            0.48367130756378174,
+            0.48036834597587585,
+            0.4796946942806244,
+            0.4753088653087616,
+            0.475569486618042,
+            0.4744073748588562,
+            0.4778091311454773,
+            0.4757375717163086,
+            0.47875240445137024,
+            0.47843050956726074,
+            0.478556364774704,
+            0.47706106305122375,
+            0.4769132435321808,
+            0.4767616093158722,
+            0.48098382353782654,
+            0.47978460788726807,
+            0.4806446135044098,
+            0.48285049200057983,
+            0.4826165735721588,
+            0.4827783703804016,
+            0.4844467341899872
+        ],
+        "learning_rate": [
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.0006584181683138013,
+            0.00032920908415690064,
+            0.00032920908415690064,
+            0.00032920908415690064,
+            0.00032920908415690064,
+            0.00032920908415690064,
+            0.00032920908415690064,
+            0.00016460454207845032,
+            0.00016460454207845032,
+            0.00016460454207845032
+        ]
+    },
+    "best_ml_model": "AIS_Random_Forest",
+    "best_overall_model": "AIS_Random_Forest",
+    "training_results": {
+        "AIS_Random_Forest": {
+            "Mean_R2": 0.43271752537181046,
+            "Mean_WAPE": 55.87185976287767,
+            "Mean_SMAPE": 79.01562108304613,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 4.942263978596043,
+                    "MSE": 260.70511218683566,
+                    "RMSE": 16.146365293366667,
+                    "R2": 0.2651406021169187,
+                    "R2_Percentage": 26.51406021169187,
+                    "WAPE": 51.10475791559546,
+                    "SMAPE": 58.62772053297841
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 62771.53802030224,
+                    "MSE": 9216125131.922173,
+                    "RMSE": 96000.65172654908,
+                    "R2": 0.5988695088759635,
+                    "R2_Percentage": 59.88695088759635,
+                    "WAPE": 41.50266043004664,
+                    "SMAPE": 59.01226269997027
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.068089260204289,
+                    "MSE": 446.1493644753963,
+                    "RMSE": 21.12224809236451,
+                    "R2": 0.31073134147906534,
+                    "R2_Percentage": 31.073134147906533,
+                    "WAPE": 54.858798354698614,
+                    "SMAPE": 64.28587072951909
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 67687.32294334167,
+                    "MSE": 9659973616.315811,
+                    "RMSE": 98285.16478246253,
+                    "R2": 0.699273978490556,
+                    "R2_Percentage": 69.9273978490556,
+                    "WAPE": 36.77348132068422,
+                    "SMAPE": 60.385579533381474
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 2.9280894887827573,
+                    "MSE": 120.28050724449058,
+                    "RMSE": 10.967247022133247,
+                    "R2": 0.27021760497041836,
+                    "R2_Percentage": 27.021760497041836,
+                    "WAPE": 86.9697138842183,
+                    "SMAPE": 116.71245032984467
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 46665.31994615977,
+                    "MSE": 6827760191.442013,
+                    "RMSE": 82630.26195917578,
+                    "R2": 0.4520721162979411,
+                    "R2_Percentage": 45.20721162979411,
+                    "WAPE": 64.02174667202281,
+                    "SMAPE": 115.06984267258278
+                }
+            }
+        },
+        "AIS_XGBoost": {
+            "Mean_R2": 0.3139506593847981,
+            "Mean_WAPE": 70.26348534652081,
+            "Mean_SMAPE": 86.76260238519842,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.845484777456146,
+                    "MSE": 249.14123438199192,
+                    "RMSE": 15.784208386295207,
+                    "R2": 0.2977361435298963,
+                    "R2_Percentage": 29.77361435298963,
+                    "WAPE": 60.44438049949247,
+                    "SMAPE": 67.76072647582207
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 84253.56470553638,
+                    "MSE": 14554840171.305534,
+                    "RMSE": 120643.44230543794,
+                    "R2": 0.3665027218516125,
+                    "R2_Percentage": 36.65027218516125,
+                    "WAPE": 55.7059329160277,
+                    "SMAPE": 69.4268528199465
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 8.705078861694464,
+                    "MSE": 481.15752649791006,
+                    "RMSE": 21.935303200501014,
+                    "R2": 0.2566462507092627,
+                    "R2_Percentage": 25.664625070926274,
+                    "WAPE": 67.56425228303402,
+                    "SMAPE": 75.68640131331755
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 95747.530067179,
+                    "MSE": 16882329851.583927,
+                    "RMSE": 129932.02011661301,
+                    "R2": 0.4744337726241903,
+                    "R2_Percentage": 47.44337726241903,
+                    "WAPE": 52.01816020075605,
+                    "SMAPE": 71.87040372856644
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.4355667489983954,
+                    "MSE": 126.4325226888304,
+                    "RMSE": 11.244221746694183,
+                    "R2": 0.23289125286164847,
+                    "R2_Percentage": 23.289125286164847,
+                    "WAPE": 102.04273412242439,
+                    "SMAPE": 117.95987346612553
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 61085.62225778309,
+                    "MSE": 9277333468.975418,
+                    "RMSE": 96318.91542669808,
+                    "R2": 0.2554938147321787,
+                    "R2_Percentage": 25.54938147321787,
+                    "WAPE": 83.80545205739021,
+                    "SMAPE": 117.87135650741243
+                }
+            }
+        },
+        "AIS_Deep_Neural_Network": {
+            "Mean_R2": 0.1369756102530654,
+            "Mean_WAPE": 75.49850534588546,
+            "Mean_SMAPE": 88.39515873042387,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.259806551612483,
+                    "MSE": 335.3301487254943,
+                    "RMSE": 18.312021972613902,
+                    "R2": 0.05479217834492489,
+                    "R2_Percentage": 5.47921783449249,
+                    "WAPE": 64.72861421487457,
+                    "SMAPE": 71.2360429884208
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 93251.50555978964,
+                    "MSE": 17336325289.634964,
+                    "RMSE": 131667.4800003211,
+                    "R2": 0.24543899109723433,
+                    "R2_Percentage": 24.543899109723434,
+                    "WAPE": 61.65510184865661,
+                    "SMAPE": 72.7102053688989
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 9.680478701423285,
+                    "MSE": 611.5831952528418,
+                    "RMSE": 24.73020815223442,
+                    "R2": 0.05514797928369575,
+                    "R2_Percentage": 5.514797928369575,
+                    "WAPE": 75.13479379050534,
+                    "SMAPE": 76.42667572614197
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 105117.52315935736,
+                    "MSE": 21473127065.81237,
+                    "RMSE": 146537.11838920668,
+                    "R2": 0.33151700735893586,
+                    "R2_Percentage": 33.151700735893584,
+                    "WAPE": 57.108733309085125,
+                    "SMAPE": 75.66710638081595
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.3681936842552487,
+                    "MSE": 156.31412151696753,
+                    "RMSE": 12.502564597592269,
+                    "R2": 0.05158951694707936,
+                    "R2_Percentage": 5.158951694707936,
+                    "WAPE": 100.04162855968075,
+                    "SMAPE": 110.9173296690588
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 68751.22938166179,
+                    "MSE": 11422203075.571684,
+                    "RMSE": 106874.70737069497,
+                    "R2": 0.08336798848652216,
+                    "R2_Percentage": 8.336798848652215,
+                    "WAPE": 94.3221603525104,
+                    "SMAPE": 123.41359224920687
+                }
+            }
+        }
+    },
+    "validation_results": {
+        "AIS_Random_Forest": {
+            "Mean_R2": 0.11077979563181099,
+            "Mean_WAPE": 67.60720085973195,
+            "Mean_SMAPE": 67.98279937088233,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.225485088082362,
+                    "MSE": 72.31972512863905,
+                    "RMSE": 8.504100489095778,
+                    "R2": 0.12475900753102809,
+                    "R2_Percentage": 12.47590075310281,
+                    "WAPE": 47.60584279534109,
+                    "SMAPE": 49.96386664231756
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 94426.83367718104,
+                    "MSE": 35351443284.945404,
+                    "RMSE": 188019.79492847397,
+                    "R2": 0.1382408283102713,
+                    "R2_Percentage": 13.824082831027129,
+                    "WAPE": 53.31209684895419,
+                    "SMAPE": 57.5256633512937
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 5.985595716723575,
+                    "MSE": 93.88725797516992,
+                    "RMSE": 9.689543744427285,
+                    "R2": 0.19342034227937832,
+                    "R2_Percentage": 19.34203422793783,
+                    "WAPE": 43.69297129972156,
+                    "SMAPE": 44.03893436717656
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 103694.39961927806,
+                    "MSE": 22726126911.914047,
+                    "RMSE": 150751.87200135874,
+                    "R2": 0.339668850220083,
+                    "R2_Percentage": 33.9668850220083,
+                    "WAPE": 40.98402402947736,
+                    "SMAPE": 45.21118195567867
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.427922645729888,
+                    "MSE": 43.549739429276606,
+                    "RMSE": 6.599222638256464,
+                    "R2": -0.19570597232251719,
+                    "R2_Percentage": -19.570597232251718,
+                    "WAPE": 137.65461918538844,
+                    "SMAPE": 110.43011347676095
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 80980.84931877186,
+                    "MSE": 14742186409.843271,
+                    "RMSE": 121417.40571204473,
+                    "R2": 0.06429571777262244,
+                    "R2_Percentage": 6.429571777262244,
+                    "WAPE": 82.39365099950905,
+                    "SMAPE": 100.7270364320666
+                }
+            }
+        },
+        "AIS_XGBoost": {
+            "Mean_R2": 0.06615994506458411,
+            "Mean_WAPE": 65.6644922885282,
+            "Mean_SMAPE": 68.13772983269125,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.324786322191358,
+                    "MSE": 78.03113524873923,
+                    "RMSE": 8.833523376815123,
+                    "R2": 0.05563733632691237,
+                    "R2_Percentage": 5.563733632691237,
+                    "WAPE": 48.51050884273977,
+                    "SMAPE": 50.732977714597794
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 94661.7760925293,
+                    "MSE": 36132483934.73795,
+                    "RMSE": 190085.46481711313,
+                    "R2": 0.11920146581533564,
+                    "R2_Percentage": 11.920146581533563,
+                    "WAPE": 53.44474211845241,
+                    "SMAPE": 58.5497770451
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.381959516555071,
+                    "MSE": 101.70391113636036,
+                    "RMSE": 10.084835702001316,
+                    "R2": 0.12626795581878747,
+                    "R2_Percentage": 12.626795581878747,
+                    "WAPE": 46.586302715657204,
+                    "SMAPE": 48.55799932203365
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 107392.44358825684,
+                    "MSE": 25642461521.235577,
+                    "RMSE": 160132.63727683865,
+                    "R2": 0.2549317283523578,
+                    "R2_Percentage": 25.49317283523578,
+                    "WAPE": 42.445633561362946,
+                    "SMAPE": 46.84480721065497
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.020600118674338,
+                    "MSE": 44.39483225201299,
+                    "RMSE": 6.6629447132640225,
+                    "R2": -0.21890892482132096,
+                    "R2_Percentage": -21.890892482132095,
+                    "WAPE": 121.29782437343223,
+                    "SMAPE": 104.43376104186086
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 80301.00115203857,
+                    "MSE": 14812542867.274754,
+                    "RMSE": 121706.7905553127,
+                    "R2": 0.05983010889543239,
+                    "R2_Percentage": 5.983010889543239,
+                    "WAPE": 81.70194211952459,
+                    "SMAPE": 99.7070566619002
+                }
+            }
+        },
+        "AIS_Deep_Neural_Network": {
+            "Mean_R2": 0.019536137971534806,
+            "Mean_WAPE": 65.7331649512067,
+            "Mean_SMAPE": 73.26586599986489,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.115807957248762,
+                    "MSE": 83.9332539994054,
+                    "RMSE": 9.161509373427798,
+                    "R2": -0.015792363714316027,
+                    "R2_Percentage": -1.5792363714316027,
+                    "WAPE": 55.716969290237834,
+                    "SMAPE": 57.37490925601654
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 99306.50614929199,
+                    "MSE": 37417773287.53268,
+                    "RMSE": 193436.74234108854,
+                    "R2": 0.08787007492647514,
+                    "R2_Percentage": 8.787007492647515,
+                    "WAPE": 56.067093085656566,
+                    "SMAPE": 59.92044003445361
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.9978353483602405,
+                    "MSE": 107.20464600666675,
+                    "RMSE": 10.353967645625842,
+                    "R2": 0.07901148092975618,
+                    "R2_Percentage": 7.901148092975618,
+                    "WAPE": 51.082003113208486,
+                    "SMAPE": 50.39126168491415
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 115247.86232757568,
+                    "MSE": 31152907670.394398,
+                    "RMSE": 176501.86307910294,
+                    "R2": 0.09482000955495973,
+                    "R2_Percentage": 9.482000955495973,
+                    "WAPE": 45.55039786450663,
+                    "SMAPE": 50.201675965255
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 2.568191681850294,
+                    "MSE": 39.26183232626097,
+                    "RMSE": 6.265926294352733,
+                    "R2": -0.07797676890980476,
+                    "R2_Percentage": -7.797676890980476,
+                    "WAPE": 103.13052087116475,
+                    "SMAPE": 112.86581963557971
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 81431.34440994263,
+                    "MSE": 16554210134.795536,
+                    "RMSE": 128663.16541573014,
+                    "R2": -0.050715604957861427,
+                    "R2_Percentage": -5.071560495786143,
+                    "WAPE": 82.85200548246594,
+                    "SMAPE": 108.84108942297036
+                }
+            }
+        }
+    },
+    "test_results": {
+        "AIS_Random_Forest": {
+            "Mean_R2": 0.060053678727783256,
+            "Mean_WAPE": 69.25538747258243,
+            "Mean_SMAPE": 70.87150225233005,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.385197655527708,
+                    "MSE": 56.21468091544905,
+                    "RMSE": 7.497645024636006,
+                    "R2": 0.15332351082426643,
+                    "R2_Percentage": 15.332351082426642,
+                    "WAPE": 57.43464443421444,
+                    "SMAPE": 59.10260079039915
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 107899.74001864897,
+                    "MSE": 24157099110.74339,
+                    "RMSE": 155425.5420152794,
+                    "R2": 0.20859165921141876,
+                    "R2_Percentage": 20.859165921141877,
+                    "WAPE": 59.12829243547269,
+                    "SMAPE": 65.4276746013683
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.40914634524791,
+                    "MSE": 102.8843094370865,
+                    "RMSE": 10.143190298771216,
+                    "R2": 0.14831980926033317,
+                    "R2_Percentage": 14.831980926033317,
+                    "WAPE": 47.205916369162644,
+                    "SMAPE": 46.23591567938155
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 111496.51437443512,
+                    "MSE": 21967216280.33911,
+                    "RMSE": 148213.41464367896,
+                    "R2": 0.2924740781796734,
+                    "R2_Percentage": 29.247407817967343,
+                    "WAPE": 42.83691627477013,
+                    "SMAPE": 48.245545772285794
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.378266900964426,
+                    "MSE": 23.016269218745702,
+                    "RMSE": 4.797527406773796,
+                    "R2": -0.489691375137993,
+                    "R2_Percentage": -48.969137513799296,
+                    "WAPE": 130.4026275541573,
+                    "SMAPE": 105.74802340004754
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 101186.44609956644,
+                    "MSE": 27924389911.551277,
+                    "RMSE": 167105.92422637588,
+                    "R2": 0.047304390029000776,
+                    "R2_Percentage": 4.730439002900077,
+                    "WAPE": 78.5239277677174,
+                    "SMAPE": 100.46925327049799
+                }
+            }
+        },
+        "AIS_XGBoost": {
+            "Mean_R2": -0.12134084809199815,
+            "Mean_WAPE": 69.11119028330887,
+            "Mean_SMAPE": 70.81057044035674,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.274260248589469,
+                    "MSE": 59.635962117899865,
+                    "RMSE": 7.722432396460319,
+                    "R2": 0.1017939404380026,
+                    "R2_Percentage": 10.179394043800261,
+                    "WAPE": 56.25146585293966,
+                    "SMAPE": 58.87544282144067
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 105349.8480293616,
+                    "MSE": 25144602128.87044,
+                    "RMSE": 158570.49577039998,
+                    "R2": 0.17624017025502814,
+                    "R2_Percentage": 17.624017025502813,
+                    "WAPE": 57.73096970610008,
+                    "SMAPE": 64.96669765998212
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.5499343351546315,
+                    "MSE": 109.39682430292821,
+                    "RMSE": 10.459293680881526,
+                    "R2": 0.09440896577523683,
+                    "R2_Percentage": 9.440896577523683,
+                    "WAPE": 48.24287600767159,
+                    "SMAPE": 49.32229065991578
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 114744.73732943469,
+                    "MSE": 24115608832.815723,
+                    "RMSE": 155292.01149066145,
+                    "R2": 0.22327808166720708,
+                    "R2_Percentage": 22.327808166720708,
+                    "WAPE": 44.08488223626935,
+                    "SMAPE": 49.888460742297276
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.3542231830239992,
+                    "MSE": 35.924815105568065,
+                    "RMSE": 5.993731317432244,
+                    "R2": -1.3251764526895946,
+                    "R2_Percentage": -132.51764526895946,
+                    "WAPE": 129.47452918670515,
+                    "SMAPE": 100.87436596691886
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 101648.39986903021,
+                    "MSE": 29269590913.87122,
+                    "RMSE": 171083.5787382039,
+                    "R2": 0.0014102060021310425,
+                    "R2_Percentage": 0.14102060021310425,
+                    "WAPE": 78.88241871016737,
+                    "SMAPE": 100.9361647915857
+                }
+            }
+        },
+        "AIS_Deep_Neural_Network": {
+            "Mean_R2": -0.015553677990161219,
+            "Mean_WAPE": 68.12127986490674,
+            "Mean_SMAPE": 76.82446285447688,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.427562245151453,
+                    "MSE": 74.56031239144824,
+                    "RMSE": 8.634831347018205,
+                    "R2": -0.12298891498445252,
+                    "R2_Percentage": -12.298891498445252,
+                    "WAPE": 68.55175533810177,
+                    "SMAPE": 64.68902280195296
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 112701.59105445906,
+                    "MSE": 25893853987.458576,
+                    "RMSE": 160915.67352951848,
+                    "R2": 0.1516940040320197,
+                    "R2_Percentage": 15.169400403201971,
+                    "WAPE": 61.75967275416376,
+                    "SMAPE": 67.54376194569113
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.029256322462889,
+                    "MSE": 109.3562349371492,
+                    "RMSE": 10.45735315159382,
+                    "R2": 0.09474496607477534,
+                    "R2_Percentage": 9.474496607477533,
+                    "WAPE": 51.77327341598653,
+                    "SMAPE": 51.1835621364931
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 122729.44617294104,
+                    "MSE": 28339369023.015038,
+                    "RMSE": 168343.01002125107,
+                    "R2": 0.08723809444345332,
+                    "R2_Percentage": 8.723809444345331,
+                    "WAPE": 47.15260418369306,
+                    "SMAPE": 53.52770060319572
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 2.534531379238381,
+                    "MSE": 19.037832430862633,
+                    "RMSE": 4.36323646286362,
+                    "R2": -0.23219338912147003,
+                    "R2_Percentage": -23.219338912147002,
+                    "WAPE": 97.83405549656054,
+                    "SMAPE": 112.93074460413885
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 105222.8646092703,
+                    "MSE": 31415943052.896244,
+                    "RMSE": 177245.43168413747,
+                    "R2": -0.07181682838529313,
+                    "R2_Percentage": -7.181682838529313,
+                    "WAPE": 81.65631800093482,
+                    "SMAPE": 111.07198503538957
+                }
+            }
+        }
+    },
+    "saved_files": {
+        "h5": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\ais_model.h5",
+        "pkl": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\ais_model.pkl",
+        "yaml": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\ais_config.yaml",
+        "json": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\ais_model_config.json"
+    }
+}
