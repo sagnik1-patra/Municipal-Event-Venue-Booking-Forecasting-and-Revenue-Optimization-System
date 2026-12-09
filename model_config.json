@@ -1,0 +1,1737 @@
+{
+    "project_name": "Municipal Event Venue Booking Forecasting and Revenue Optimization System",
+    "version": "1.0.0",
+    "created_at": "2026-12-09T11:36:53.406829",
+    "dataset_path": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\3490091a-b1a1-4e60-be6b-c8ac27b80ab2.csv",
+    "dataset_summary": {
+        "city": "Surat",
+        "records": 3446,
+        "start_date": "2017-06-23",
+        "end_date": "2026-12-08",
+        "total_bookings": 89859,
+        "total_revenue": 1563448665.0,
+        "partyplot_bookings": 33769,
+        "communityhall_bookings": 45273,
+        "auditorium_bookings": 10817,
+        "partyplot_revenue": 553027790.0,
+        "communityhall_revenue": 716587485.0,
+        "auditorium_revenue": 293833390.0
+    },
+    "input_features": [
+        "Year",
+        "Month",
+        "Day",
+        "Quarter",
+        "DayOfWeek",
+        "DayOfYear",
+        "WeekOfYear",
+        "IsWeekend",
+        "IsMonthStart",
+        "IsMonthEnd",
+        "TimeIndex",
+        "DaysSincePreviousRecord",
+        "Month_Sin",
+        "Month_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "DayOfYear_Sin",
+        "DayOfYear_Cos",
+        "No_of_booking_partyplot_Lag_1",
+        "No_of_booking_partyplot_Lag_3",
+        "No_of_booking_partyplot_Lag_7",
+        "No_of_booking_partyplot_Lag_14",
+        "No_of_booking_partyplot_Lag_30",
+        "No_of_booking_partyplot_RollingMean_7",
+        "No_of_booking_partyplot_RollingStd_7",
+        "No_of_booking_partyplot_RollingMax_7",
+        "No_of_booking_partyplot_RollingMean_14",
+        "No_of_booking_partyplot_RollingStd_14",
+        "No_of_booking_partyplot_RollingMax_14",
+        "No_of_booking_partyplot_RollingMean_30",
+        "No_of_booking_partyplot_RollingStd_30",
+        "No_of_booking_partyplot_RollingMax_30",
+        "TotAmt_of_booking_partyplot_Lag_1",
+        "TotAmt_of_booking_partyplot_Lag_3",
+        "TotAmt_of_booking_partyplot_Lag_7",
+        "TotAmt_of_booking_partyplot_Lag_14",
+        "TotAmt_of_booking_partyplot_Lag_30",
+        "TotAmt_of_booking_partyplot_RollingMean_7",
+        "TotAmt_of_booking_partyplot_RollingStd_7",
+        "TotAmt_of_booking_partyplot_RollingMax_7",
+        "TotAmt_of_booking_partyplot_RollingMean_14",
+        "TotAmt_of_booking_partyplot_RollingStd_14",
+        "TotAmt_of_booking_partyplot_RollingMax_14",
+        "TotAmt_of_booking_partyplot_RollingMean_30",
+        "TotAmt_of_booking_partyplot_RollingStd_30",
+        "TotAmt_of_booking_partyplot_RollingMax_30",
+        "No_of_booking_communityHall_Lag_1",
+        "No_of_booking_communityHall_Lag_3",
+        "No_of_booking_communityHall_Lag_7",
+        "No_of_booking_communityHall_Lag_14",
+        "No_of_booking_communityHall_Lag_30",
+        "No_of_booking_communityHall_RollingMean_7",
+        "No_of_booking_communityHall_RollingStd_7",
+        "No_of_booking_communityHall_RollingMax_7",
+        "No_of_booking_communityHall_RollingMean_14",
+        "No_of_booking_communityHall_RollingStd_14",
+        "No_of_booking_communityHall_RollingMax_14",
+        "No_of_booking_communityHall_RollingMean_30",
+        "No_of_booking_communityHall_RollingStd_30",
+        "No_of_booking_communityHall_RollingMax_30",
+        "TotAmt_of_booking_communityHall_Lag_1",
+        "TotAmt_of_booking_communityHall_Lag_3",
+        "TotAmt_of_booking_communityHall_Lag_7",
+        "TotAmt_of_booking_communityHall_Lag_14",
+        "TotAmt_of_booking_communityHall_Lag_30",
+        "TotAmt_of_booking_communityHall_RollingMean_7",
+        "TotAmt_of_booking_communityHall_RollingStd_7",
+        "TotAmt_of_booking_communityHall_RollingMax_7",
+        "TotAmt_of_booking_communityHall_RollingMean_14",
+        "TotAmt_of_booking_communityHall_RollingStd_14",
+        "TotAmt_of_booking_communityHall_RollingMax_14",
+        "TotAmt_of_booking_communityHall_RollingMean_30",
+        "TotAmt_of_booking_communityHall_RollingStd_30",
+        "TotAmt_of_booking_communityHall_RollingMax_30",
+        "No_of_booking_auditorium_Lag_1",
+        "No_of_booking_auditorium_Lag_3",
+        "No_of_booking_auditorium_Lag_7",
+        "No_of_booking_auditorium_Lag_14",
+        "No_of_booking_auditorium_Lag_30",
+        "No_of_booking_auditorium_RollingMean_7",
+        "No_of_booking_auditorium_RollingStd_7",
+        "No_of_booking_auditorium_RollingMax_7",
+        "No_of_booking_auditorium_RollingMean_14",
+        "No_of_booking_auditorium_RollingStd_14",
+        "No_of_booking_auditorium_RollingMax_14",
+        "No_of_booking_auditorium_RollingMean_30",
+        "No_of_booking_auditorium_RollingStd_30",
+        "No_of_booking_auditorium_RollingMax_30",
+        "TotAmt_of_booking_auditorium_Lag_1",
+        "TotAmt_of_booking_auditorium_Lag_3",
+        "TotAmt_of_booking_auditorium_Lag_7",
+        "TotAmt_of_booking_auditorium_Lag_14",
+        "TotAmt_of_booking_auditorium_Lag_30",
+        "TotAmt_of_booking_auditorium_RollingMean_7",
+        "TotAmt_of_booking_auditorium_RollingStd_7",
+        "TotAmt_of_booking_auditorium_RollingMax_7",
+        "TotAmt_of_booking_auditorium_RollingMean_14",
+        "TotAmt_of_booking_auditorium_RollingStd_14",
+        "TotAmt_of_booking_auditorium_RollingMax_14",
+        "TotAmt_of_booking_auditorium_RollingMean_30",
+        "TotAmt_of_booking_auditorium_RollingStd_30",
+        "TotAmt_of_booking_auditorium_RollingMax_30"
+    ],
+    "output_targets": [
+        "No_of_booking_partyplot",
+        "TotAmt_of_booking_partyplot",
+        "No_of_booking_communityHall",
+        "TotAmt_of_booking_communityHall",
+        "No_of_booking_auditorium",
+        "TotAmt_of_booking_auditorium"
+    ],
+    "input_dimension": 102,
+    "output_dimension": 6,
+    "feature_engineering": {
+        "lags": [
+            1,
+            3,
+            7,
+            14,
+            30
+        ],
+        "rolling_windows": [
+            7,
+            14,
+            30
+        ],
+        "date_origin": "2017-06-23"
+    },
+    "model_parameters": {
+        "Ridge_Regression": {
+            "alpha": 1.0,
+            "copy_X": true,
+            "fit_intercept": true,
+            "max_iter": null,
+            "positive": false,
+            "random_state": null,
+            "solver": "auto",
+            "tol": 0.0001
+        },
+        "Decision_Tree": {
+            "ccp_alpha": 0.0,
+            "criterion": "squared_error",
+            "max_depth": 12,
+            "max_features": null,
+            "max_leaf_nodes": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 5,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "random_state": 42,
+            "splitter": "best"
+        },
+        "Random_Forest": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "criterion": "squared_error",
+            "max_depth": 15,
+            "max_features": 1.0,
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 3,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 200,
+            "n_jobs": -1,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        },
+        "Extra_Trees": {
+            "bootstrap": false,
+            "ccp_alpha": 0.0,
+            "criterion": "squared_error",
+            "max_depth": 15,
+            "max_features": 1.0,
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 3,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 200,
+            "n_jobs": -1,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        },
+        "Gradient_Boosting": {
+            "estimator__alpha": 0.9,
+            "estimator__ccp_alpha": 0.0,
+            "estimator__criterion": "friedman_mse",
+            "estimator__init": null,
+            "estimator__learning_rate": 0.05,
+            "estimator__loss": "squared_error",
+            "estimator__max_depth": 4,
+            "estimator__max_features": null,
+            "estimator__max_leaf_nodes": null,
+            "estimator__min_impurity_decrease": 0.0,
+            "estimator__min_samples_leaf": 1,
+            "estimator__min_samples_split": 2,
+            "estimator__min_weight_fraction_leaf": 0.0,
+            "estimator__n_estimators": 150,
+            "estimator__n_iter_no_change": null,
+            "estimator__random_state": 42,
+            "estimator__subsample": 1.0,
+            "estimator__tol": 0.0001,
+            "estimator__validation_fraction": 0.1,
+            "estimator__verbose": 0,
+            "estimator__warm_start": false,
+            "estimator": "GradientBoostingRegressor(learning_rate=0.05, max_depth=4, n_estimators=150,\n                          random_state=42)",
+            "n_jobs": -1
+        },
+        "XGBoost": {
+            "estimator__objective": "reg:squarederror",
+            "estimator__base_score": null,
+            "estimator__booster": null,
+            "estimator__callbacks": null,
+            "estimator__colsample_bylevel": null,
+            "estimator__colsample_bynode": null,
+            "estimator__colsample_bytree": 0.8,
+            "estimator__device": null,
+            "estimator__early_stopping_rounds": null,
+            "estimator__enable_categorical": false,
+            "estimator__eval_metric": null,
+            "estimator__feature_types": null,
+            "estimator__feature_weights": null,
+            "estimator__gamma": null,
+            "estimator__grow_policy": null,
+            "estimator__importance_type": null,
+            "estimator__interaction_constraints": null,
+            "estimator__learning_rate": 0.05,
+            "estimator__max_bin": null,
+            "estimator__max_cat_threshold": null,
+            "estimator__max_cat_to_onehot": null,
+            "estimator__max_delta_step": null,
+            "estimator__max_depth": 5,
+            "estimator__max_leaves": null,
+            "estimator__min_child_weight": null,
+            "estimator__missing": NaN,
+            "estimator__monotone_constraints": null,
+            "estimator__multi_strategy": null,
+            "estimator__n_estimators": 200,
+            "estimator__n_jobs": 1,
+            "estimator__num_parallel_tree": null,
+            "estimator__random_state": 42,
+            "estimator__reg_alpha": null,
+            "estimator__reg_lambda": null,
+            "estimator__sampling_method": null,
+            "estimator__scale_pos_weight": null,
+            "estimator__subsample": 0.8,
+            "estimator__tree_method": null,
+            "estimator__validate_parameters": null,
+            "estimator__verbosity": 0,
+            "estimator": "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=0.8, device=None, early_stopping_rounds=None,\n             enable_categorical=False, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.05, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=5,\n             max_leaves=None, min_child_weight=None, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=200,\n             n_jobs=1, num_parallel_tree=None, ...)",
+            "n_jobs": -1
+        }
+    },
+    "deep_learning_architecture": {
+        "module": "keras",
+        "class_name": "Sequential",
+        "config": {
+            "name": "sequential",
+            "trainable": true,
+            "dtype": {
+                "module": "keras",
+                "class_name": "DTypePolicy",
+                "config": {
+                    "name": "float32"
+                },
+                "registered_name": null
+            },
+            "layers": [
+                {
+                    "module": "keras.layers",
+                    "class_name": "InputLayer",
+                    "config": {
+                        "batch_shape": [
+                            null,
+                            102
+                        ],
+                        "dtype": "float32",
+                        "sparse": false,
+                        "ragged": false,
+                        "name": "input_layer"
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 256,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            102
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "BatchNormalization",
+                    "config": {
+                        "name": "batch_normalization",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "axis": -1,
+                        "momentum": 0.99,
+                        "epsilon": 0.001,
+                        "center": true,
+                        "scale": true,
+                        "beta_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "gamma_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_mean_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_variance_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "beta_regularizer": null,
+                        "gamma_regularizer": null,
+                        "beta_constraint": null,
+                        "gamma_constraint": null,
+                        "synchronized": false
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            256
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dropout",
+                    "config": {
+                        "name": "dropout",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "rate": 0.25,
+                        "seed": null,
+                        "noise_shape": null
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_1",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 128,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            256
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "BatchNormalization",
+                    "config": {
+                        "name": "batch_normalization_1",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "axis": -1,
+                        "momentum": 0.99,
+                        "epsilon": 0.001,
+                        "center": true,
+                        "scale": true,
+                        "beta_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "gamma_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_mean_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "moving_variance_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Ones",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "beta_regularizer": null,
+                        "gamma_regularizer": null,
+                        "beta_constraint": null,
+                        "gamma_constraint": null,
+                        "synchronized": false
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            128
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dropout",
+                    "config": {
+                        "name": "dropout_1",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "rate": 0.2,
+                        "seed": null,
+                        "noise_shape": null
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_2",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 64,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            128
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dropout",
+                    "config": {
+                        "name": "dropout_2",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "rate": 0.15,
+                        "seed": null,
+                        "noise_shape": null
+                    },
+                    "registered_name": null
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_3",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 32,
+                        "activation": "relu",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            64
+                        ]
+                    }
+                },
+                {
+                    "module": "keras.layers",
+                    "class_name": "Dense",
+                    "config": {
+                        "name": "dense_4",
+                        "trainable": true,
+                        "dtype": {
+                            "module": "keras",
+                            "class_name": "DTypePolicy",
+                            "config": {
+                                "name": "float32"
+                            },
+                            "registered_name": null
+                        },
+                        "units": 6,
+                        "activation": "linear",
+                        "use_bias": true,
+                        "kernel_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "GlorotUniform",
+                            "config": {
+                                "seed": null
+                            },
+                            "registered_name": null
+                        },
+                        "bias_initializer": {
+                            "module": "keras.initializers",
+                            "class_name": "Zeros",
+                            "config": {},
+                            "registered_name": null
+                        },
+                        "kernel_regularizer": null,
+                        "bias_regularizer": null,
+                        "kernel_constraint": null,
+                        "bias_constraint": null
+                    },
+                    "registered_name": null,
+                    "build_config": {
+                        "input_shape": [
+                            null,
+                            32
+                        ]
+                    }
+                }
+            ],
+            "build_input_shape": [
+                null,
+                102
+            ]
+        },
+        "registered_name": null,
+        "build_config": {
+            "input_shape": [
+                null,
+                102
+            ]
+        },
+        "compile_config": {
+            "loss": "mse",
+            "loss_weights": null,
+            "metrics": [
+                "mae"
+            ],
+            "weighted_metrics": null,
+            "run_eagerly": false,
+            "steps_per_execution": 1,
+            "jit_compile": false
+        }
+    },
+    "training_configuration": {
+        "epochs": 200,
+        "epochs_completed": 56,
+        "batch_size": 32,
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "random_seed": 42
+    },
+    "data_split": {
+        "training_samples": 2391,
+        "validation_samples": 512,
+        "testing_samples": 513,
+        "training_start": "2017-07-23",
+        "training_end": "2024-02-17",
+        "validation_start": "2024-02-18",
+        "validation_end": "2025-07-13",
+        "testing_start": "2025-07-14",
+        "testing_end": "2026-12-08"
+    },
+    "best_ml_model": "Extra_Trees",
+    "best_overall_model": "Extra_Trees",
+    "validation_results": {
+        "Ridge_Regression": {
+            "Mean_R2": -0.022218303482943808,
+            "Mean_WAPE": 73.3138909992263,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.413618843511863,
+                    "RMSE": 9.490498454038246,
+                    "R2": -0.09005629845077134,
+                    "WAPE": 58.4301218483643
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 98561.40108856175,
+                    "RMSE": 188837.00673321536,
+                    "R2": 0.1307334248808546,
+                    "WAPE": 55.64641697471019
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.137470563808174,
+                    "RMSE": 10.813498323110345,
+                    "R2": -0.004553436604998629,
+                    "WAPE": 52.10129638822049
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 110775.89339872757,
+                    "RMSE": 155624.24929912944,
+                    "R2": 0.29629457989717767,
+                    "WAPE": 43.782903354562876
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.6183671548848966,
+                    "RMSE": 7.41490637725038,
+                    "R2": -0.5095593114353063,
+                    "WAPE": 145.30227320008368
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 83169.35167222172,
+                    "RMSE": 122737.96551093966,
+                    "R2": 0.043831220815381156,
+                    "WAPE": 84.62033422941626
+                }
+            }
+        },
+        "Decision_Tree": {
+            "Mean_R2": -0.32984446914129045,
+            "Mean_WAPE": 75.97858282596484,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.12254939454891,
+                    "RMSE": 10.295599233893158,
+                    "R2": -0.2828448672909025,
+                    "WAPE": 55.77838594322139
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 111982.42884073216,
+                    "RMSE": 208292.66528133475,
+                    "R2": -0.05761285113225112,
+                    "WAPE": 63.22374540427838
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.044955335453366,
+                    "RMSE": 13.186013495336393,
+                    "R2": -0.4937146519658633,
+                    "WAPE": 51.425964239408664
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 122591.1704916562,
+                    "RMSE": 178252.86491302407,
+                    "R2": 0.07677109245231606,
+                    "WAPE": 48.45275632704197
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.5832349230469234,
+                    "RMSE": 8.573292421948176,
+                    "R2": -1.0180601742620263,
+                    "WAPE": 143.8914729882372
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 91502.80309607882,
+                    "RMSE": 137706.26456301482,
+                    "R2": -0.20360536264901552,
+                    "WAPE": 93.09917205360144
+                }
+            }
+        },
+        "Random_Forest": {
+            "Mean_R2": 0.005716973943509211,
+            "Mean_WAPE": 72.07218470379173,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.377521066164742,
+                    "RMSE": 8.559150004524009,
+                    "R2": 0.11339095295311619,
+                    "WAPE": 48.99093925046882
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 97356.10501568505,
+                    "RMSE": 189996.8503488919,
+                    "R2": 0.12002249966641643,
+                    "WAPE": 54.9659233219362
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.256293769253095,
+                    "RMSE": 9.947853115436905,
+                    "R2": 0.14984260380431336,
+                    "WAPE": 45.668982176469704
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 103013.10518125791,
+                    "RMSE": 149957.1757608008,
+                    "R2": 0.3466124392923946,
+                    "WAPE": 40.71475020445416
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.885443321873117,
+                    "RMSE": 7.967376930765498,
+                    "R2": -0.7428883431091662,
+                    "WAPE": 156.02721418031655
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 84589.53975897207,
+                    "RMSE": 122513.73474839433,
+                    "R2": 0.047321691053980874,
+                    "WAPE": 86.06529908910493
+                }
+            }
+        },
+        "Extra_Trees": {
+            "Mean_R2": 0.09742900714484887,
+            "Mean_WAPE": 67.53326473661873,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.1551784082822305,
+                    "RMSE": 8.481286744595605,
+                    "R2": 0.12944868428325207,
+                    "WAPE": 46.96532642420822
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 93221.03240325872,
+                    "RMSE": 187664.29405150528,
+                    "R2": 0.14149651229774862,
+                    "WAPE": 52.63131796659002
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 5.983733311625098,
+                    "RMSE": 9.639324656873644,
+                    "R2": 0.2017593784213808,
+                    "WAPE": 43.679376326661675
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 102445.2400765392,
+                    "RMSE": 149352.91838558082,
+                    "R2": 0.35186752351124906,
+                    "WAPE": 40.490308024522136
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.447633561190978,
+                    "RMSE": 6.857876856327888,
+                    "R2": -0.2912733933106062,
+                    "WAPE": 138.44614771213966
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 81564.1342258956,
+                    "RMSE": 122259.25241296047,
+                    "R2": 0.05127533766606884,
+                    "WAPE": 82.98711196559074
+                }
+            }
+        },
+        "Gradient_Boosting": {
+            "Mean_R2": -0.8292895620246691,
+            "Mean_WAPE": 89.88974058230191,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.258987026501139,
+                    "RMSE": 10.538341846353244,
+                    "R2": -0.34405006939510163,
+                    "WAPE": 57.02137646919187
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 115785.88286774434,
+                    "RMSE": 210689.16584682948,
+                    "R2": -0.08208947371224729,
+                    "WAPE": 65.37112344876341
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 9.259356643296984,
+                    "RMSE": 13.324111364679567,
+                    "R2": -0.5251660069604482,
+                    "WAPE": 67.59039922110145
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 106043.21932120598,
+                    "RMSE": 152833.3142804797,
+                    "R2": 0.3213084854615387,
+                    "WAPE": 41.9123681199795
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 4.351953164117283,
+                    "RMSE": 12.798999009374182,
+                    "R2": -3.4977037721539137,
+                    "WAPE": 174.76078588455286
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 130407.28903092124,
+                    "RMSE": 170634.52865493542,
+                    "R2": -0.8480365353878421,
+                    "WAPE": 132.6823903502224
+                }
+            }
+        },
+        "XGBoost": {
+            "Mean_R2": -0.7384416689514864,
+            "Mean_WAPE": 85.3424366137516,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.518806252628565,
+                    "RMSE": 11.824464923019466,
+                    "R2": -0.6921305941988634,
+                    "WAPE": 59.38841283533497
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 101329.51303100586,
+                    "RMSE": 193531.59930362648,
+                    "R2": 0.08697528020173995,
+                    "WAPE": 57.20925506021501
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 8.172630124725401,
+                    "RMSE": 11.597230568423296,
+                    "R2": -0.15544477355407826,
+                    "WAPE": 59.65763649642722
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 103513.9995727539,
+                    "RMSE": 148872.7774383191,
+                    "R2": 0.35602806792628316,
+                    "WAPE": 40.91272297687654
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 4.491274195941514,
+                    "RMSE": 13.206514374458475,
+                    "R2": -3.7886738012883656,
+                    "WAPE": 180.35548143702394
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 112567.24905014038,
+                    "RMSE": 139626.36514957878,
+                    "R2": -0.23740419279563407,
+                    "WAPE": 114.53111087663193
+                }
+            }
+        },
+        "Naive_Baseline": {
+            "Mean_R2": -0.7064532786586547,
+            "Mean_WAPE": 85.74459121104326,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 7.373046875,
+                    "RMSE": 11.914982034187043,
+                    "R2": -0.7181365107997368,
+                    "WAPE": 67.17081850533808
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 135604.921875,
+                    "RMSE": 261404.52380257906,
+                    "R2": -0.665731364135091,
+                    "WAPE": 76.56068139391506
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 8.69140625,
+                    "RMSE": 13.3624356874037,
+                    "R2": -0.5339523363889351,
+                    "WAPE": 63.44453949244368
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 164402.3046875,
+                    "RMSE": 226935.40644603726,
+                    "R2": -0.4963764912650195,
+                    "WAPE": 64.97812833241291
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.125,
+                    "RMSE": 8.468922968713319,
+                    "R2": -0.969224375457634,
+                    "WAPE": 125.49019607843137
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 114820.01953125,
+                    "RMSE": 170969.4633121772,
+                    "R2": -0.8552985939055124,
+                    "WAPE": 116.82318346371845
+                }
+            }
+        },
+        "Deep_Neural_Network": {
+            "Mean_R2": -0.03725336516138816,
+            "Mean_WAPE": 64.9678466284121,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.135788762709126,
+                    "RMSE": 9.677774250386474,
+                    "R2": -0.1335008696435176,
+                    "WAPE": 55.89900082752798
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 103266.93014526367,
+                    "RMSE": 201086.83649789364,
+                    "R2": 0.014297067409021813,
+                    "WAPE": 58.303094224464076
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.499614685191773,
+                    "RMSE": 10.911177592744217,
+                    "R2": -0.02278384170904868,
+                    "WAPE": 47.44514854317348
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 118496.2484588623,
+                    "RMSE": 182542.68522393316,
+                    "R2": 0.03179966935946932,
+                    "WAPE": 46.83428528514339
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 2.4908299626549706,
+                    "RMSE": 6.265653074016368,
+                    "R2": -0.0778827624563927,
+                    "WAPE": 100.02391693171333
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 79907.5570640564,
+                    "RMSE": 127725.05324362023,
+                    "R2": -0.03544945392786114,
+                    "WAPE": 81.3016339584504
+                }
+            }
+        }
+    },
+    "test_results": {
+        "Ridge_Regression": {
+            "Mean_R2": -0.034031097242604745,
+            "Mean_WAPE": 69.64634150903642,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.511445687615891,
+                    "RMSE": 8.180263155978775,
+                    "R2": -0.007864852897196739,
+                    "WAPE": 58.78111512987426
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 110563.55167711334,
+                    "RMSE": 157976.00756294347,
+                    "R2": 0.18240522030441964,
+                    "WAPE": 60.588042335773466
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.435811717300174,
+                    "RMSE": 11.667454916915137,
+                    "R2": -0.12688516615668144,
+                    "WAPE": 54.767715879037894
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 118414.982417219,
+                    "RMSE": 153827.27099010156,
+                    "R2": 0.23786132480839983,
+                    "WAPE": 45.49498893256758
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.0233603706883936,
+                    "RMSE": 4.8294808839045595,
+                    "R2": -0.5096013560983017,
+                    "WAPE": 116.7030752568206
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 105076.98599886154,
+                    "RMSE": 169492.4462517182,
+                    "R2": 0.01989824658373196,
+                    "WAPE": 81.54311152014468
+                }
+            }
+        },
+        "Decision_Tree": {
+            "Mean_R2": -0.4495037542092046,
+            "Mean_WAPE": 75.4578425022362,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.0276286565336,
+                    "RMSE": 9.009198464478402,
+                    "R2": -0.22247520341458715,
+                    "WAPE": 64.28635136801948
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 126194.09871221939,
+                    "RMSE": 185786.46079299538,
+                    "R2": -0.13079522272851207,
+                    "WAPE": 69.15347127803436
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.397798403239103,
+                    "RMSE": 13.123404902608963,
+                    "R2": -0.42567474442955167,
+                    "WAPE": 54.487732675687866
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 133405.84648304418,
+                    "RMSE": 176224.17510838137,
+                    "R2": -0.00022637573752426476,
+                    "WAPE": 51.254472917131075
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.3456950730183808,
+                    "RMSE": 6.568995678064425,
+                    "R2": -1.7929253427546907,
+                    "WAPE": 129.14534029032575
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 108783.75928221861,
+                    "RMSE": 181583.6208314393,
+                    "R2": -0.12492563619036168,
+                    "WAPE": 84.41968648421867
+                }
+            }
+        },
+        "Random_Forest": {
+            "Mean_R2": -0.23649805589664327,
+            "Mean_WAPE": 75.9247484191776,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.754579387345267,
+                    "RMSE": 7.828406969131731,
+                    "R2": 0.07697271267619599,
+                    "WAPE": 61.374204276676124
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 111456.14409656338,
+                    "RMSE": 158931.29472669613,
+                    "R2": 0.17248726765448563,
+                    "WAPE": 61.07717665244378
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.707983791465515,
+                    "RMSE": 10.437606073524863,
+                    "R2": 0.0981606035534911,
+                    "WAPE": 49.40697322357228
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 112144.34620848017,
+                    "RMSE": 148774.2893965166,
+                    "R2": 0.2871090539214022,
+                    "WAPE": 43.085813006572195
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 4.158360391860489,
+                    "RMSE": 6.936958545759538,
+                    "R2": -2.1145805916624054,
+                    "WAPE": 160.51458848942295
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 103204.15535195697,
+                    "RMSE": 165912.58448213997,
+                    "R2": 0.06086261847697105,
+                    "WAPE": 80.0897348663783
+                }
+            }
+        },
+        "Extra_Trees": {
+            "Mean_R2": -0.013752630262213609,
+            "Mean_WAPE": 69.49780822924187,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.277067100956671,
+                    "RMSE": 7.405931691264859,
+                    "R2": 0.1739104004573575,
+                    "WAPE": 56.281401721221876
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 107419.62254189335,
+                    "RMSE": 154028.56407617463,
+                    "R2": 0.22275421518921468,
+                    "WAPE": 58.86519146262436
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 6.5662562115241805,
+                    "RMSE": 10.312716651695274,
+                    "R2": 0.1196131035126673,
+                    "WAPE": 48.36309313010631
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 110082.83953449166,
+                    "RMSE": 147445.8010271366,
+                    "R2": 0.2997838096050368,
+                    "WAPE": 42.29378296609073
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 3.429566901662254,
+                    "RMSE": 5.4582385608962145,
+                    "R2": -0.9282635909532029,
+                    "WAPE": 132.38283074136464
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 101542.9024821042,
+                    "RMSE": 168643.98299818757,
+                    "R2": 0.029686280615644933,
+                    "WAPE": 78.80054935404324
+                }
+            }
+        },
+        "Gradient_Boosting": {
+            "Mean_R2": -2.913582389311781,
+            "Mean_WAPE": 95.14772159375246,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.957176456091438,
+                    "RMSE": 8.887310482457911,
+                    "R2": -0.18962054477592338,
+                    "WAPE": 63.534958876817214
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 123401.61991927322,
+                    "RMSE": 176307.38819850824,
+                    "R2": -0.0183495262951463,
+                    "WAPE": 67.62321270038959
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 9.855048496274044,
+                    "RMSE": 13.983801223491803,
+                    "R2": -0.6187429241593874,
+                    "WAPE": 72.58635863013043
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 115121.86954606044,
+                    "RMSE": 152586.36616824605,
+                    "R2": 0.2501078785321804,
+                    "WAPE": 44.22977628321562
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 5.523260065188111,
+                    "RMSE": 16.502148112682445,
+                    "R2": -16.625536125021213,
+                    "WAPE": 213.20033208739662
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 141375.20144357783,
+                    "RMSE": 193646.64481363117,
+                    "R2": -0.27935309415119614,
+                    "WAPE": 109.71169098456525
+                }
+            }
+        },
+        "XGBoost": {
+            "Mean_R2": -1.1494889980745115,
+            "Mean_WAPE": 84.35969987717942,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.440202918433771,
+                    "RMSE": 7.62904603156369,
+                    "R2": 0.12338636583294949,
+                    "WAPE": 58.02129100117515
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 109710.93652914838,
+                    "RMSE": 157254.16276652287,
+                    "R2": 0.18985987357962486,
+                    "WAPE": 60.1208152804064
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 9.029309678960729,
+                    "RMSE": 12.855697489507193,
+                    "R2": -0.3681026620412271,
+                    "WAPE": 66.50446324920107
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 114592.01241928607,
+                    "RMSE": 151827.58561608236,
+                    "R2": 0.2575474526373953,
+                    "WAPE": 44.02620538681074
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 4.660560897800193,
+                    "RMSE": 11.139395274534518,
+                    "R2": -7.0312769863788365,
+                    "WAPE": 179.89975474578623
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 125749.53110151681,
+                    "RMSE": 176958.38330869042,
+                    "R2": -0.06834803207697471,
+                    "WAPE": 97.58566959969697
+                }
+            }
+        },
+        "Naive_Baseline": {
+            "Mean_R2": -0.6626872897851329,
+            "Mean_WAPE": 85.36165821915881,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 6.992202729044834,
+                    "RMSE": 10.166738567476553,
+                    "R2": -0.5567936894565209,
+                    "WAPE": 74.57380457380458
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 148430.955165692,
+                    "RMSE": 221742.15582118373,
+                    "R2": -0.6108398798111598,
+                    "WAPE": 81.33911093758596
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 9.0,
+                    "RMSE": 14.308015174915562,
+                    "R2": -0.6946740657722272,
+                    "WAPE": 66.28858578607323
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 171741.42300194933,
+                    "RMSE": 227802.5673488794,
+                    "R2": -0.6714160126085627,
+                    "WAPE": 65.98298609890205
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 2.9298245614035086,
+                    "RMSE": 5.206645925485265,
+                    "R2": -0.7545973296973774,
+                    "WAPE": 113.09255079006772
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 142897.32943469787,
+                    "RMSE": 222420.90898848328,
+                    "R2": -0.68780276136495,
+                    "WAPE": 110.8929111285193
+                }
+            }
+        },
+        "Deep_Neural_Network": {
+            "Mean_R2": -0.1291438311027881,
+            "Mean_WAPE": 67.4534429613554,
+            "Target_Metrics": {
+                "No_of_booking_partyplot": {
+                    "MAE": 5.864884402087325,
+                    "RMSE": 8.597690836770857,
+                    "R2": -0.11334919402528221,
+                    "WAPE": 62.5506382176881
+                },
+                "TotAmt_of_booking_partyplot": {
+                    "MAE": 113700.81271320663,
+                    "RMSE": 169246.1199086549,
+                    "R2": 0.06158858095025177,
+                    "WAPE": 62.30723913788324
+                },
+                "No_of_booking_communityHall": {
+                    "MAE": 7.725177400525783,
+                    "RMSE": 12.980738982920615,
+                    "R2": -0.3948459107911757,
+                    "WAPE": 56.89900942526528
+                },
+                "TotAmt_of_booking_communityHall": {
+                    "MAE": 132931.12393396685,
+                    "RMSE": 178239.44882192943,
+                    "R2": -0.023234067124260793,
+                    "WAPE": 51.072084703448645
+                },
+                "No_of_booking_auditorium": {
+                    "MAE": 2.3852365563313165,
+                    "RMSE": 4.336393282503886,
+                    "R2": -0.21707880808225033,
+                    "WAPE": 92.07120793062192
+                },
+                "TotAmt_of_booking_auditorium": {
+                    "MAE": 102857.18965080514,
+                    "RMSE": 178573.8874719468,
+                    "R2": -0.08794358754401133,
+                    "WAPE": 79.8204783532252
+                }
+            }
+        }
+    },
+    "revenue_analysis": {
+        "actual_total_revenue": 293244210.0,
+        "predicted_total_revenue": 288886852.8530474,
+        "actual_total_bookings": 13104.0,
+        "predicted_total_bookings": 15854.930660729366,
+        "revenue_mae": 204277.47806506627,
+        "revenue_rmse": 288610.2463061847,
+        "revenue_r2": 0.3638096682564299
+    },
+    "training_history": {
+        "loss": [
+            1.3120968341827393,
+            1.0350494384765625,
+            0.9669823050498962,
+            0.9378734230995178,
+            0.9004349112510681,
+            0.8721300363540649,
+            0.8395278453826904,
+            0.810958981513977,
+            0.7673344016075134,
+            0.7231242656707764,
+            0.7401703596115112,
+            0.664778470993042,
+            0.6265645027160645,
+            0.6055268049240112,
+            0.5707119703292847,
+            0.5509849786758423,
+            0.5319571495056152,
+            0.5249459147453308,
+            0.50886070728302,
+            0.4933144152164459,
+            0.473615825176239,
+            0.4676854610443115,
+            0.4568677842617035,
+            0.4527774155139923,
+            0.43658795952796936,
+            0.425381600856781,
+            0.40708738565444946,
+            0.43606823682785034,
+            0.43822717666625977,
+            0.40533196926116943,
+            0.39858025312423706,
+            0.38405492901802063,
+            0.3781719505786896,
+            0.3718806207180023,
+            0.3918358385562897,
+            0.37570956349372864,
+            0.3759147524833679,
+            0.3636839687824249,
+            0.36216360330581665,
+            0.3639826774597168,
+            0.36331138014793396,
+            0.35056009888648987,
+            0.3491593599319458,
+            0.33803635835647583,
+            0.347199022769928,
+            0.34635308384895325,
+            0.3246382474899292,
+            0.33687034249305725,
+            0.329600989818573,
+            0.3319001793861389,
+            0.34282222390174866,
+            0.3237612545490265,
+            0.31668421626091003,
+            0.33425459265708923,
+            0.3227292597293854,
+            0.3048553168773651
+        ],
+        "mae": [
+            0.7144768834114075,
+            0.576000452041626,
+            0.5415008664131165,
+            0.532016396522522,
+            0.5183787941932678,
+            0.5079809427261353,
+            0.5020331144332886,
+            0.49499964714050293,
+            0.48913002014160156,
+            0.4796057939529419,
+            0.479155033826828,
+            0.46276819705963135,
+            0.45326510071754456,
+            0.4483647048473358,
+            0.44508397579193115,
+            0.43370872735977173,
+            0.4281705915927887,
+            0.42750731110572815,
+            0.42183956503868103,
+            0.42162713408470154,
+            0.41606399416923523,
+            0.4121098816394806,
+            0.41191336512565613,
+            0.40507829189300537,
+            0.40289613604545593,
+            0.39754518866539,
+            0.3988894522190094,
+            0.3973989188671112,
+            0.3966165781021118,
+            0.391349732875824,
+            0.38888370990753174,
+            0.38324978947639465,
+            0.38077419996261597,
+            0.38219472765922546,
+            0.3810107111930847,
+            0.37979793548583984,
+            0.3748109042644501,
+            0.37253785133361816,
+            0.3763464093208313,
+            0.37246474623680115,
+            0.3758530616760254,
+            0.37074264883995056,
+            0.37130191922187805,
+            0.36761000752449036,
+            0.3654545247554779,
+            0.3667815029621124,
+            0.36335161328315735,
+            0.3668263554573059,
+            0.3583084046840668,
+            0.3614950180053711,
+            0.36333951354026794,
+            0.3591810464859009,
+            0.3575969934463501,
+            0.36197933554649353,
+            0.3593748211860657,
+            0.3521437644958496
+        ],
+        "val_loss": [
+            0.8450204133987427,
+            0.8296467065811157,
+            0.8263054490089417,
+            0.8175185322761536,
+            0.8208724856376648,
+            0.8118156790733337,
+            0.8688143491744995,
+            0.839587390422821,
+            0.8223572969436646,
+            0.912067711353302,
+            0.8232994079589844,
+            0.8800832629203796,
+            0.8284640312194824,
+            0.911727786064148,
+            0.8102024793624878,
+            0.8196708559989929,
+            0.8097364902496338,
+            0.8373862504959106,
+            0.8226823806762695,
+            0.8293124437332153,
+            0.8049643039703369,
+            0.811627984046936,
+            0.8141559958457947,
+            0.852280855178833,
+            0.8157001733779907,
+            0.8370385766029358,
+            0.8314621448516846,
+            0.8438241481781006,
+            0.8055058717727661,
+            0.8136534690856934,
+            0.8095194101333618,
+            0.8216961026191711,
+            0.8240927457809448,
+            0.8076785802841187,
+            0.8020972609519958,
+            0.7995608448982239,
+            0.8178256154060364,
+            0.8314151763916016,
+            0.8332120776176453,
+            0.8298460245132446,
+            0.8412308692932129,
+            0.852888822555542,
+            0.828345775604248,
+            0.8219795227050781,
+            0.8236380815505981,
+            0.8279637694358826,
+            0.8348826169967651,
+            0.8376257419586182,
+            0.8293949961662292,
+            0.8413305282592773,
+            0.841400682926178,
+            0.8393670916557312,
+            0.8374345898628235,
+            0.8344320058822632,
+            0.833690881729126,
+            0.8273986577987671
+        ],
+        "val_mae": [
+            0.49379074573516846,
+            0.48567235469818115,
+            0.4897642731666565,
+            0.4946489930152893,
+            0.4989190101623535,
+            0.5144359469413757,
+            0.5463292002677917,
+            0.5308555364608765,
+            0.510332465171814,
+            0.570612907409668,
+            0.5198100805282593,
+            0.5431720614433289,
+            0.5155754089355469,
+            0.5576729774475098,
+            0.49803823232650757,
+            0.5021511912345886,
+            0.49199172854423523,
+            0.5080539584159851,
+            0.49928539991378784,
+            0.49988529086112976,
+            0.4915112257003784,
+            0.49717170000076294,
+            0.4929482638835907,
+            0.5093576908111572,
+            0.48855575919151306,
+            0.5021541714668274,
+            0.4926573932170868,
+            0.4950922429561615,
+            0.48060476779937744,
+            0.48802515864372253,
+            0.481500506401062,
+            0.4857897162437439,
+            0.4873785972595215,
+            0.47533607482910156,
+            0.4757145941257477,
+            0.47252073884010315,
+            0.4807576537132263,
+            0.48556065559387207,
+            0.48267531394958496,
+            0.48045679926872253,
+            0.48681873083114624,
+            0.4930710196495056,
+            0.48353099822998047,
+            0.4803708493709564,
+            0.4805903434753418,
+            0.4837064743041992,
+            0.48617246747016907,
+            0.48717373609542847,
+            0.48441803455352783,
+            0.4906994700431824,
+            0.48885154724121094,
+            0.49015963077545166,
+            0.4901067316532135,
+            0.4885424077510834,
+            0.48743271827697754,
+            0.4863699674606323
+        ],
+        "learning_rate": [
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0010000000474974513,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0005000000237487257,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0002500000118743628,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            0.0001250000059371814,
+            6.25000029685907e-05,
+            6.25000029685907e-05,
+            6.25000029685907e-05,
+            6.25000029685907e-05
+        ]
+    },
+    "saved_files": {
+        "h5": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\model.h5",
+        "pkl": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\model.pkl",
+        "yaml": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\config.yaml",
+        "json": "C:\\Users\\sagni\\Downloads\\Municipal Event Venue Booking Forecasting and Revenue Optimization System\\model_config.json"
+    }
+}
